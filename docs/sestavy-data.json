@@ -1,5 +1,5 @@
 {
- "aktualizovano": "29.11.2026 16:30",
+ "aktualizovano": "29.11.2026 21:17",
  "zapasy": [
   {
    "kolo": 1,
@@ -14885,9 +14885,9 @@
    "datum": "neděle 29.11.",
    "domaci": "České Budějovice",
    "hoste": "Vítkovice",
-   "odehrano": false,
-   "cas": "16:00",
-   "vysledek": "",
+   "odehrano": true,
+   "cas": "",
+   "vysledek": "3:0",
    "hokejcz_id": "2928418",
    "sestava": {
     "A": {
@@ -15245,8 +15245,246 @@
      ]
     }
    },
-   "sestava_cas": "29.11.2026 19:13",
-   "zapis": null
+   "sestava_cas": null,
+   "zapis": {
+    "goly": [
+     {
+      "cas": "03:56",
+      "vteriny": 236,
+      "tym": "BANES Motor České Budějovice",
+      "strelec": "Mccormack Graeme",
+      "asistence": [
+       "Nordsäter Lucas",
+       "Bulíř Michal"
+      ],
+      "situace": "5/5",
+      "na_ledu_za": [
+       "Mccormack Graeme",
+       "Nordsäter Lucas",
+       "Bulíř Michal",
+       "Ordoš Jan",
+       "Novák Pavel"
+      ],
+      "na_ledu_proti": [
+       "Martel Jordan",
+       "Nellis Anthony",
+       "Leahy Joseph Francis",
+       "Brůna Patrik",
+       "Šebesta Michal"
+      ]
+     },
+     {
+      "cas": "17:10",
+      "vteriny": 1030,
+      "tym": "BANES Motor České Budějovice",
+      "strelec": "Mccormack Graeme",
+      "asistence": [
+       "Koláček Josef",
+       "Kundrátek Tomáš"
+      ],
+      "situace": "5/4",
+      "na_ledu_za": [
+       "Mccormack Graeme",
+       "Koláček Josef",
+       "Kundrátek Tomáš",
+       "Novák Pavel",
+       "Bulíř Michal"
+      ],
+      "na_ledu_proti": [
+       "Leahy Joseph Francis",
+       "Lacka Jakub",
+       "Demel Patrik",
+       "Nellis Anthony"
+      ]
+     },
+     {
+      "cas": "54:24",
+      "vteriny": 3264,
+      "tym": "BANES Motor České Budějovice",
+      "strelec": "Koláček Josef",
+      "asistence": [],
+      "situace": "TS",
+      "na_ledu_za": [
+       "Koláček Josef"
+      ],
+      "na_ledu_proti": []
+     }
+    ],
+    "tresty": [
+     {
+      "cas": "---",
+      "vteriny": 0,
+      "tym": "HC VÍTKOVICE RIDERA",
+      "hrac": "Holland Rhett",
+      "min": "TS",
+      "od": "---",
+      "do": "---",
+      "duvod": "hákování"
+     },
+     {
+      "cas": "05:13",
+      "vteriny": 313,
+      "tym": "HC VÍTKOVICE RIDERA",
+      "hrac": "Šír Jan",
+      "min": "2",
+      "od": "05:13",
+      "do": "07:13",
+      "duvod": "sekání"
+     },
+     {
+      "cas": "06:34",
+      "vteriny": 394,
+      "tym": "BANES Motor České Budějovice",
+      "hrac": "Novák Pavel",
+      "min": "2",
+      "od": "06:34",
+      "do": "08:34",
+      "duvod": "nedovolené bránění"
+     },
+     {
+      "cas": "16:01",
+      "vteriny": 961,
+      "tym": "HC VÍTKOVICE RIDERA",
+      "hrac": "Holland Rhett",
+      "min": "2",
+      "od": "16:01",
+      "do": "17:10",
+      "duvod": "držení"
+     },
+     {
+      "cas": "33:16",
+      "vteriny": 1996,
+      "tym": "BANES Motor České Budějovice",
+      "hrac": "Bell Parker",
+      "min": "2",
+      "od": "33:16",
+      "do": "35:16",
+      "duvod": "vysoká hůl"
+     },
+     {
+      "cas": "37:07",
+      "vteriny": 2227,
+      "tym": "BANES Motor České Budějovice",
+      "hrac": "Ordoš Jan",
+      "min": "2",
+      "od": "37:07",
+      "do": "39:07",
+      "duvod": "sekání"
+     },
+     {
+      "cas": "39:27",
+      "vteriny": 2367,
+      "tym": "BANES Motor České Budějovice",
+      "hrac": "Nordsäter Lucas",
+      "min": "2",
+      "od": "39:27",
+      "do": "41:27",
+      "duvod": "sekání"
+     },
+     {
+      "cas": "39:27",
+      "vteriny": 2367,
+      "tym": "HC VÍTKOVICE RIDERA",
+      "hrac": "Abdul Jindřich",
+      "min": "2",
+      "od": "39:27",
+      "do": "41:27",
+      "duvod": "sekání"
+     },
+     {
+      "cas": "49:34",
+      "vteriny": 2974,
+      "tym": "BANES Motor České Budějovice",
+      "hrac": "Pour Jakub",
+      "min": "2",
+      "od": "49:34",
+      "do": "51:34",
+      "duvod": "podrážení"
+     },
+     {
+      "cas": "51:30",
+      "vteriny": 3090,
+      "tym": "HC VÍTKOVICE RIDERA",
+      "hrac": "Pavelka Tomáš",
+      "min": "2",
+      "od": "51:30",
+      "do": "53:30",
+      "duvod": "podrážení"
+     }
+    ],
+    "nejlepsi": {
+     "A": {
+      "tym": "BANES Motor České Budějovice",
+      "hrac": "Mccormack Graeme"
+     },
+     "B": {
+      "tym": "HC VÍTKOVICE RIDERA",
+      "hrac": "Zbořil Jakub"
+     }
+    },
+    "bez_brankare": {
+     "A": [
+      [
+       3600,
+       null
+      ]
+     ],
+     "B": [
+      [
+       3600,
+       null
+      ]
+     ]
+    },
+    "datum": "29.11.2026",
+    "rozhodci": {
+     "hlavni": [
+      "Tomáš Hacaperka",
+      "Jiří Ondráček (TR97)"
+     ],
+     "carovi": [
+      "Michal Zíka",
+      "Lukáš Rampír"
+     ]
+    },
+    "divaci": "5802",
+    "tretiny": [
+     {
+      "tretina": "1",
+      "goly": [
+       2,
+       0
+      ],
+      "strely": [
+       12,
+       7
+      ]
+     },
+     {
+      "tretina": "2",
+      "goly": [
+       0,
+       0
+      ],
+      "strely": [
+       5,
+       8
+      ]
+     },
+     {
+      "tretina": "3",
+      "goly": [
+       1,
+       0
+      ],
+      "strely": [
+       14,
+       12
+      ]
+     }
+    ],
+    "najezdy": []
+   }
   },
   {
    "kolo": 25,

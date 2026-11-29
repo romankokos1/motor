@@ -185,11 +185,11 @@
   },
   "24": {
     "datum": "neděle 29.11.",
-    "cas": "16:00",
+    "cas": null,
     "misto": "České Budějovice, Budvar aréna",
-    "odehrano": false,
+    "odehrano": true,
     "souper": "Vítkovice",
-    "vysledek": null
+    "vysledek": "3:0"
   },
   "25": {
     "datum": "pátek 4.12.",
