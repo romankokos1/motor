@@ -2078,28 +2078,79 @@ def build_comebacks(zapasy: list, games: list, kde: str | None = None) -> dict:
     return out
 
 
+def _motor_brankar(z: dict) -> str | None:
+    """Jediný brankář Motoru, který v zápase nastoupil (jinak None — nelze říct,
+    kdo chytal trestné střílení, které v zápise nemá čas)."""
+    try:
+        letter = "A" if _motor_side(z) == "domaci" else "B"
+        jmena = [h["jmeno"] for h in z["sestava"][letter]["hraci"] if h.get("post") == "GK" and h.get("hral")]
+    except (KeyError, TypeError):
+        return None
+    if len(jmena) != 1:
+        return None
+    kanon = {k.casefold(): k for k in (z.get("pozice") or {}).get(_motor_side(z), {})}
+    return kanon.get(jmena[0].casefold(), jmena[0])
+
+
+NEZNAMY_STRELEC = "střelec neuveden (TS)"
+NEZNAMY_BRANKAR = "brankář neuveden (TS)"
+
+
 def build_shootouts(zapasy: list, games: list) -> dict:
-    """Nájezdy v sezóně: střelci Motoru, brankáři Motoru, zápasy."""
+    """Nájezdy v sezóně: střelci Motoru, brankáři Motoru, zápasy. Počítají se
+    i trestná střílení ze hry (v zápise značka TS): v tabulce trestů má hráč,
+    který faulem TS způsobil, v minutách „TS“; proměněné TS je gól se situací
+    „TS“. Střelec neproměněného TS ani brankář v zápise uvedeni nejsou."""
     gk = _game_by_kolo(games)
-    strelci, brankari, zapasy_sn = {}, {}, []
+    strelci, brankari, zapasy_sn, zapasy_ts = {}, {}, [], []
+    ts = {"pro": [0, 0], "proti": [0, 0]}  # [pokusy, góly]
     for z in zapasy:
-        pokusy = z.get("najezdy") or []
-        if not pokusy:
-            continue
         g = gk.get(z["kolo"]) or {}
         souper = z["hoste"] if _motor_side(z) == "domaci" else z["domaci"]
-        motor_pokusy = []
-        for p in pokusy:
-            if _is_motor(p["tym"]):
-                e = strelci.setdefault(p["strelec"], {"pokusy": 0, "goly": 0})
-                e["pokusy"] += 1; e["goly"] += p["gol"]
-                motor_pokusy.append(f'{p["strelec"]} {"✅" if p["gol"] else "❌"}')
-            elif p["brankar"]:
-                e = brankari.setdefault(p["brankar"], {"najezdy": 0, "zakroky": 0})
-                e["najezdy"] += 1; e["zakroky"] += not p["gol"]
-        zapasy_sn.append({"kolo": z["kolo"], "souper": souper, "vyhra": bool(g.get("vyhra")),
-                          "motor": motor_pokusy})
-    return {"strelci": strelci, "brankari": brankari, "zapasy": sorted(zapasy_sn, key=lambda x: -x["kolo"])}
+        pokusy = z.get("najezdy") or []
+        if pokusy:
+            motor_pokusy = []
+            for p in pokusy:
+                if _is_motor(p["tym"]):
+                    e = strelci.setdefault(p["strelec"], {"pokusy": 0, "goly": 0})
+                    e["pokusy"] += 1; e["goly"] += p["gol"]
+                    motor_pokusy.append(f'{p["strelec"]} {"✅" if p["gol"] else "❌"}')
+                elif p["brankar"]:
+                    e = brankari.setdefault(p["brankar"], {"najezdy": 0, "zakroky": 0})
+                    e["najezdy"] += 1; e["zakroky"] += not p["gol"]
+            zapasy_sn.append({"kolo": z["kolo"], "souper": souper, "vyhra": bool(g.get("vyhra")),
+                              "motor": motor_pokusy})
+
+        # --- trestná střílení ze hry (TS)
+        tr = [t for t in z.get("tresty") or [] if t.get("min") == "TS"]
+        gl = [x for x in z.get("goly") or [] if x.get("situace") == "TS"]
+        pro_g = [x for x in gl if _is_motor(x["tym"])]
+        proti_g = [x for x in gl if not _is_motor(x["tym"])]
+        pro_n = max(sum(1 for t in tr if not _is_motor(t["tym"])), len(pro_g))
+        proti_n = max(sum(1 for t in tr if _is_motor(t["tym"])), len(proti_g))
+        if not pro_n and not proti_n:
+            continue
+        pro, proti = [], []
+        for x in pro_g:
+            e = strelci.setdefault(x["strelec"], {"pokusy": 0, "goly": 0})
+            e["pokusy"] += 1; e["goly"] += 1
+            pro.append(f'{x["strelec"]} ✅')
+        if pro_n > len(pro_g):
+            e = strelci.setdefault(NEZNAMY_STRELEC, {"pokusy": 0, "goly": 0})
+            e["pokusy"] += pro_n - len(pro_g)
+            pro += ["❌"] * (pro_n - len(pro_g))
+        if proti_n:
+            jm = _motor_brankar(z) or NEZNAMY_BRANKAR
+            e = brankari.setdefault(jm, {"najezdy": 0, "zakroky": 0})
+            e["najezdy"] += proti_n; e["zakroky"] += proti_n - len(proti_g)
+            proti += [f'gól ({x["strelec"]})' for x in proti_g] + ["chytil"] * (proti_n - len(proti_g))
+        ts["pro"][0] += pro_n; ts["pro"][1] += len(pro_g)
+        ts["proti"][0] += proti_n; ts["proti"][1] += len(proti_g)
+        zapasy_ts.append({"kolo": z["kolo"], "souper": souper, "vyhra": bool(g.get("vyhra")),
+                          "pro": pro, "proti": proti})
+    return {"strelci": strelci, "brankari": brankari, "ts": ts,
+            "zapasy": sorted(zapasy_sn, key=lambda x: -x["kolo"]),
+            "zapasy_ts": sorted(zapasy_ts, key=lambda x: -x["kolo"])}
 
 
 def build_referees(zapasy: list, games: list) -> list:
@@ -2287,6 +2338,7 @@ PAGE_CSS = """
   .scope:nth-child(2) .scope-h::before { background: var(--accent); }
   .scope:nth-child(3) .scope-h::before { background: var(--text-3); }
   .sg-pos { color: var(--pos) !important; }
+  .tag-ts { font-size: 12px; font-weight: 600; letter-spacing: .02em; color: var(--text-3); }
   .sg-neg { color: var(--neg) !important; }
   td.sgn-pos, td.sgn-pos strong, td.num.sgn-pos, td.num.sgn-pos strong { color: var(--pos); }
   td.sgn-neg, td.sgn-neg strong, td.num.sgn-neg, td.num.sgn-neg strong { color: var(--neg); }
@@ -3246,7 +3298,7 @@ def render_html(
 
     # --- Nájezdy
     so = build_shootouts(zapis_all, games)
-    if so["zapasy"]:
+    if so["zapasy"] or so["zapasy_ts"]:
         so_sh = "".join(
             f"<tr><td>{esc(jm)}</td><td>{e['pokusy']}</td><td><strong>{e['goly']}</strong></td>"
             f"<td>{e['pokusy'] - e['goly']}</td><td>{pct(e['goly'], e['pokusy'])}</td></tr>"
@@ -3263,11 +3315,27 @@ def render_html(
             f"{esc(', '.join(x['motor']) or '–')}</li>"
             for x in so["zapasy"]
         )
+        ts_games = "".join(
+            f"<li><strong>{x['kolo']}. kolo</strong> — "
+            f"{esc(souper_of(next(z for z in zapis_all if z['kolo'] == x['kolo'])))}: "
+            + (f"<span class='tag-ts'>TS pro Motor</span> {esc(', '.join(x['pro']))}" if x["pro"] else "")
+            + (" · " if x["pro"] and x["proti"] else "")
+            + (f"<span class='tag-ts'>TS proti</span> {esc(', '.join(x['proti']))}" if x["proti"] else "")
+            + "</li>"
+            for x in so["zapasy_ts"]
+        )
+        ts = so["ts"]
+        ts_line = ""
+        if ts["pro"][0] or ts["proti"][0]:
+            ts_line = (" Trestná střílení ze hry (TS): "
+                       f"Motor {ts['pro'][1]} z {ts['pro'][0]}, soupeři {ts['proti'][1]} z {ts['proti'][0]}.")
+        so_head = (f"{len(so['zapasy'])} zápasů rozhodnutých nájezdy, "
+                   f"bilance {sum(x['vyhra'] for x in so['zapasy'])}–{sum(not x['vyhra'] for x in so['zapasy'])}."
+                   if so["zapasy"] else "Zatím žádný zápas rozhodnutý nájezdy.")
         shootout_html = f"""
     <div class="card">
       <h2>🎯 Nájezdy v sezóně</h2>
-      <p class="muted small keep">{len(so['zapasy'])} zápasů rozhodnutých nájezdy,
-      bilance {sum(x['vyhra'] for x in so['zapasy'])}–{sum(not x['vyhra'] for x in so['zapasy'])}.</p>
+      <p class="muted small keep">{so_head}{ts_line}</p>
       <table class="tbl-so">
         <thead><tr><th>Střelec</th><th>{lbl("Pokusy","Pok")}</th><th>{lbl("Proměnil","G")}</th><th>{lbl("Neproměnil","X")}</th><th>%</th></tr></thead>
         <tbody>{so_sh}</tbody>
@@ -3276,7 +3344,7 @@ def render_html(
         <thead><tr><th>Brankář</th><th>{lbl("Nájezdy","N")}</th><th>{lbl("Chytil","Ch")}</th><th>{lbl("Pustil","Pu")}</th><th>%</th></tr></thead>
         <tbody>{so_gk}</tbody>
       </table>
-      <ul class="changes">{so_games}</ul>
+      <ul class="changes">{so_games}{ts_games}</ul>
     </div>"""
     else:
         shootout_html = """
