@@ -299,5 +299,188 @@
         "z": 5
       }
     }
+  },
+  "2026-12": {
+    "skaters": {
+      "Štencel Jan": {
+        "z": 23,
+        "g": 5,
+        "a": 14,
+        "b": 19
+      },
+      "Kundrátek Tomáš": {
+        "z": 15,
+        "g": 0,
+        "a": 5,
+        "b": 5
+      },
+      "McCormack Graeme": {
+        "z": 8,
+        "g": 2,
+        "a": 2,
+        "b": 4
+      },
+      "Vráblík Roman": {
+        "z": 23,
+        "g": 2,
+        "a": 2,
+        "b": 4
+      },
+      "Nordsäter Lucas": {
+        "z": 23,
+        "g": 0,
+        "a": 4,
+        "b": 4
+      },
+      "Pýcha Pavel": {
+        "z": 19,
+        "g": 0,
+        "a": 4,
+        "b": 4
+      },
+      "Vála Ondřej": {
+        "z": 14,
+        "g": 0,
+        "a": 3,
+        "b": 3
+      },
+      "Nedorost Václav": {
+        "z": 17,
+        "g": 0,
+        "a": 2,
+        "b": 2
+      },
+      "Andersen Ole Einar Engeland": {
+        "z": 5,
+        "g": 0,
+        "a": 1,
+        "b": 1
+      },
+      "Kachyňa Ondřej": {
+        "z": 14,
+        "g": 0,
+        "a": 1,
+        "b": 1
+      },
+      "Lantoši Róbert": {
+        "z": 23,
+        "g": 3,
+        "a": 21,
+        "b": 24
+      },
+      "Olesen Nick Alexander": {
+        "z": 22,
+        "g": 13,
+        "a": 7,
+        "b": 20
+      },
+      "Hoch Štěpán": {
+        "z": 22,
+        "g": 3,
+        "a": 11,
+        "b": 14
+      },
+      "Bell Parker": {
+        "z": 20,
+        "g": 8,
+        "a": 2,
+        "b": 10
+      },
+      "Ordoš Jan": {
+        "z": 23,
+        "g": 7,
+        "a": 3,
+        "b": 10
+      },
+      "Koláček Josef": {
+        "z": 15,
+        "g": 5,
+        "a": 5,
+        "b": 10
+      },
+      "Ahl Filip": {
+        "z": 18,
+        "g": 3,
+        "a": 4,
+        "b": 7
+      },
+      "Bulíř Michal": {
+        "z": 22,
+        "g": 1,
+        "a": 6,
+        "b": 7
+      },
+      "Beránek Martin": {
+        "z": 23,
+        "g": 5,
+        "a": 1,
+        "b": 6
+      },
+      "Toman Matěj": {
+        "z": 23,
+        "g": 1,
+        "a": 4,
+        "b": 5
+      },
+      "Pour Jakub": {
+        "z": 22,
+        "g": 4,
+        "a": 0,
+        "b": 4
+      },
+      "Krastenbergs Renars": {
+        "z": 14,
+        "g": 1,
+        "a": 3,
+        "b": 4
+      },
+      "Zachar Marek": {
+        "z": 22,
+        "g": 1,
+        "a": 1,
+        "b": 2
+      },
+      "Hejduk Marek": {
+        "z": 21,
+        "g": 0,
+        "a": 1,
+        "b": 1
+      },
+      "Drančák Samuel": {
+        "z": 1,
+        "g": 0,
+        "a": 0,
+        "b": 0
+      },
+      "Humeník Matyáš": {
+        "z": 1,
+        "g": 0,
+        "a": 0,
+        "b": 0
+      },
+      "Lev Jakub": {
+        "z": 3,
+        "g": 0,
+        "a": 0,
+        "b": 0
+      },
+      "Novák Pavel": {
+        "z": 1,
+        "g": 0,
+        "a": 0,
+        "b": 0
+      }
+    },
+    "goalkeepers": {
+      "Klouček Milan": {
+        "z": 15
+      },
+      "Mařík Matyáš": {
+        "z": 6
+      },
+      "Strmeň Jan": {
+        "z": 5
+      }
+    }
   }
 }
