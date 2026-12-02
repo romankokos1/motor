@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T19:07:28Z",
+  "generated": "2026-12-02T02:21:05Z",
   "teams": {
     "mdo": "Mladší dorost",
     "sdo": "Starší dorost",
@@ -675,7 +675,7 @@
     {
       "team": "u20",
       "date": "2026-12-12",
-      "time": "12:00",
+      "time": "15:00",
       "home": true,
       "opponent": "HC Verva Litvínov",
       "location": "České Budějovice, Budvar aréna",
