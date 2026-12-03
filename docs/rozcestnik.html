@@ -16,13 +16,15 @@
   :root {
     --bg: #FFFFFF; --surface-2: #F3F4F6; --line: #E4E6EA; --line-strong: #C5C9CF;
     --text: #15181C; --text-2: #3F454D; --text-3: #6A717B;
-    --accent: #1F5FA8; --accent-ink: #FFFFFF; --pos: #1E7B3A; --neg: #C2352A; --warn: #A06A00; --hover: #F3F4F6;
+    --accent: #1F5FA8; --accent-ink: #FFFFFF;
+    --g-stats: #1F5FA8; --g-sestavy: #6B4FA3; --g-mladez: #1E7B3A; --g-clanky: #A06A00; --g-bilance: #2A7F8E; --g-gratulace: #A8456B; --pos: #1E7B3A; --neg: #C2352A; --warn: #A06A00; --hover: #F3F4F6;
   }
   @media (prefers-color-scheme: dark) {
     :root {
       --bg: #121416; --surface-2: #1B1E22; --line: #2A2E34; --line-strong: #444A52;
       --text: #ECEEF0; --text-2: #C3C8CE; --text-3: #8D949D;
-      --accent: #6EA8F0; --accent-ink: #0E1419; --pos: #4CC27A; --neg: #F0685D; --warn: #D9A441; --hover: #1B1E22;
+      --accent: #6EA8F0; --accent-ink: #0E1419;
+      --g-stats: #6EA8F0; --g-sestavy: #B39DE0; --g-mladez: #4CC27A; --g-clanky: #D9A441; --g-bilance: #55BFD0; --g-gratulace: #E58BAF; --pos: #4CC27A; --neg: #F0685D; --warn: #D9A441; --hover: #1B1E22;
     }
   }
   * { box-sizing: border-box; }
@@ -32,92 +34,99 @@
   h2 { font-size: 16px; font-weight: 600; margin: 0; }
   .small { font-size: 13px; color: var(--text-3); }
   section { border-top: 1px solid var(--line); margin-top: 24px; padding-top: 14px; }
+  section.grp { border-top: 0; padding-top: 0; margin-top: 14px; }
   .head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 4px; }
   a { color: inherit; text-decoration: none; }
   a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
-  .list { list-style: none; margin: 8px 0 0; padding: 0; }
-  .list > li { border-top: 1px solid var(--line); }
-  .list > li:first-child { border-top: 0; }
-  .row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 16px; align-items: center; padding: 10px 8px; transition: background-color .12s, box-shadow .12s; }
-  .row:hover { background: var(--hover); box-shadow: inset 2px 0 0 var(--accent); }
-  a.row:hover .name { color: var(--accent); }
-  .name { font-weight: 600; }
+  /* nástroje = skupiny s lehkým podbarvením */
+  .grp { --h: var(--accent); margin-top: 14px; border-left: 3px solid var(--h); border-radius: 0 6px 6px 0;
+         background: color-mix(in srgb, var(--h) 6%, var(--bg)); }
+  .grp-head { padding: 12px 14px 4px; }
+  .grp-head .t { font-weight: 600; font-size: 16px; }
+  .grp-head .d { font-size: 13px; color: var(--text-3); }
+  .list { list-style: none; margin: 6px 0 0; padding: 0 0 6px; }
+  .list > li { border-top: 1px solid color-mix(in srgb, var(--h) 16%, var(--bg)); }
+  .row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 16px; align-items: center; padding: 9px 14px; transition: background-color .12s, box-shadow .12s; }
+  .row:hover { background: color-mix(in srgb, var(--h) 11%, var(--bg)); box-shadow: inset 2px 0 0 var(--h); }
+  .name { font-weight: 500; }
+  a.row:hover .name { color: var(--h); }
+  .tag { font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--text-3); margin-right: 8px; }
   .desc { grid-column: 1; color: var(--text-3); font-size: 13px; }
   .go { color: var(--text-3); font-size: 18px; line-height: 1; }
-  a.row:hover .go { color: var(--accent); }
+  a.row:hover .go { color: var(--h); }
 
-  /* workflow */
-  .wf { grid-template-columns: minmax(0, 1fr) auto; }
   .wf .state { grid-column: 1; display: flex; gap: 8px; align-items: center; font-size: 13px; color: var(--text-3); flex-wrap: wrap; }
   .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--line-strong); flex: none; }
   .dot.ok { background: var(--pos); } .dot.fail { background: var(--neg); }
   .dot.run { background: var(--warn); animation: puls 1.2s ease-in-out infinite; }
   @keyframes puls { 50% { opacity: .35; } }
-  .state a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
-  .btn { grid-column: 2; grid-row: 1 / span 3; align-self: center; font: inherit; font-size: 14px; font-weight: 500; border: 1px solid var(--accent); background: transparent; color: var(--accent); border-radius: 6px; padding: 6px 12px; cursor: pointer; white-space: nowrap; transition: background-color .12s, color .12s; }
-  .btn:hover { background: var(--accent); color: var(--accent-ink); }
+  .state a:hover { color: var(--h); text-decoration: underline; text-underline-offset: 3px; }
+  .btn { grid-column: 2; grid-row: 1 / span 3; align-self: center; font: inherit; font-size: 14px; font-weight: 500; border: 1px solid var(--h); background: transparent; color: var(--h); border-radius: 6px; padding: 6px 12px; cursor: pointer; white-space: nowrap; transition: background-color .12s, color .12s; }
+  .btn:hover { background: var(--h); color: var(--bg); }
+  .top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
   @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 </style>
 </head>
 <body>
 <main>
   <h1>Rozcestník</h1>
-  <p class="small" style="margin:0">HC Motor České Budějovice – stránky, hlídače a ruční spuštění workflow.</p>
+  <p class="small" style="margin:0">HC Motor České Budějovice – nástroje a jejich workflow. „Spustit“ otevře workflow na GitHubu, tam stačí kliknout na Run workflow.</p>
 
-  <section>
-    <div class="head"><h2>Stránky</h2></div>
-    <ul class="list" id="stranky"></ul>
-  </section>
-
-  <section>
-    <div class="head">
-      <h2>Workflow</h2>
-      <a class="small" id="vsechny" href="#" target="_blank" rel="noopener">všechny běhy na GitHubu →</a>
-    </div>
-    <p class="small" style="margin:0">„Spustit“ otevře stránku workflow na GitHubu. Tam stačí kliknout na Run workflow.</p>
-    <ul class="list" id="workflow"></ul>
-  </section>
+  <div class="top" style="margin-top:6px">
+    <span></span>
+    <a class="small" id="vsechny" href="#" target="_blank" rel="noopener">všechny běhy na GitHubu →</a>
+  </div>
+  <div id="nastroje"></div>
 </main>
 
 <script>
 const REPO = "romankokos1/motor";
 const GH = `https://github.com/${REPO}`;
 
-const STRANKY = [
-  ["Statistiky hráčů", "stats.html", "Sezóna, bilance, zápasy a hráči A-týmu"],
-  ["Sestavy", "sestavy.html", "Sestavy a zápis utkání pro redakci"],
-  ["Reportáž", "reportaz.html", "Titulky, perex a text reportáže ze zápisu"],
-  ["Mládež", "mladez.html", "Junioři a dorost: rozpis, sestavy a reportáž"],
-  ["Hlídač článků", "clanky.html", "Články o klubu z pravidelných zdrojů"],
-  ["Bilance proti týmům", "bilance-proti-tymum.html", "Hráči a brankáři proti soupeřům"],
+// Nástroje: [barva, název, popis, stránky [název, soubor, popis], workflow [soubor, název, popis]]
+const NASTROJE = [
+  ["--g-stats", "Statistiky A-týmu", "Sezóna, bilance, zápasy a hráči",
+    [["Statistiky hráčů", "stats.html", "Přehled sezóny, bilance, zápasy"]],
+    [["hokej-stats.yml", "Hlídač hokejových statistik", "Denně ráno: stahuje data a zápisy, obnovuje stats.html"]]],
+  ["--g-sestavy", "Sestavy a reportáž", "Texty ze zápisu o utkání pro redakci",
+    [["Sestavy", "sestavy.html", "Sestavy a zápis utkání"], ["Reportáž", "reportaz.html", "Titulky, perex a text reportáže"]],
+    [["sestavy-predem.yml", "Sestavy před zápasem", "Denně dopoledne: v den zápasu kontroluje sestavy v zápise"]]],
+  ["--g-mladez", "Mládež", "Junioři a dorost",
+    [["Mládež", "mladez.html", "Rozpis, sestavy a reportáž"]],
+    [["aktualizace-rozpisu-a-statistik.yml", "Rozpis mládeže a statistiky", "Denně ráno: rozpis mládeže a následně statistiky"]]],
+  ["--g-clanky", "Hlídač článků", "Články o klubu z pravidelných zdrojů",
+    [["Hlídač článků", "clanky.html", "Přehled článků"]],
+    [["clanky.yml", "Hlídač článků", "Čtyřikrát denně: nové články"],
+     ["clanky-zpetne.yml", "Články – zpětné doplnění", "Ručně: doplní starší články"]]],
+  ["--g-bilance", "Bilance proti týmům", "Hráči a brankáři proti soupeřům",
+    [["Bilance proti týmům", "bilance-proti-tymum.html", "Tabulky podle soupeřů"]],
+    [["bilance-import.yml", "Import bilance", "Po nahrání scripts/bilance_raw.json nebo ručně"]]],
+  ["--g-gratulace", "Gratulace", "Gratulace z Facebooku",
+    [],
+    [["gratulace.yml", "Gratulace z Facebooku", "Ručně: stáhne gratulace"]]],
 ];
-
-// [soubor, název, popis]
-const WORKFLOWS = [
-  ["hokej-stats.yml", "Hlídač hokejových statistik", "Denně ráno: stahuje data a zápisy, obnovuje stats.html"],
-  ["sestavy-predem.yml", "Sestavy před zápasem", "Denně dopoledne: v den zápasu kontroluje sestavy v zápise"],
-  ["aktualizace-rozpisu-a-statistik.yml", "Rozpis mládeže a statistiky", "Denně ráno: rozpis mládeže a následně statistiky"],
-  ["clanky.yml", "Hlídač článků", "Čtyřikrát denně: nové články o klubu"],
-  ["clanky-zpetne.yml", "Články – zpětné doplnění", "Ručně: doplní starší články"],
-  ["gratulace.yml", "Gratulace z Facebooku", "Ručně: stáhne gratulace"],
-  ["bilance-import.yml", "Import bilance", "Po nahrání scripts/bilance_raw.json nebo ručně"],
-];
+const WORKFLOWS = NASTROJE.flatMap(n => n[4]);
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
-$("stranky").innerHTML = STRANKY.map(([n, u, d]) =>
-  `<li><a class="row" href="${esc(u)}"><span class="name">${esc(n)}</span><span class="go" aria-hidden="true">→</span><span class="desc">${esc(d)}</span></a></li>`).join("");
-
 $("vsechny").href = `${GH}/actions`;
-$("workflow").innerHTML = WORKFLOWS.map(([f, n, d]) =>
-  `<li class="row wf" data-f="${esc(f)}">
-     <span class="name">${esc(n)}</span>
-     <a class="btn" href="${GH}/actions/workflows/${esc(f)}" target="_blank" rel="noopener" aria-label="Spustit workflow ${esc(n)}">Spustit</a>
-     <span class="desc">${esc(d)}</span>
-     <span class="state"><span class="dot"></span><span class="txt">načítám…</span></span>
-   </li>`).join("");
+$("nastroje").innerHTML = NASTROJE.map(([h, n, d, stranky, wf]) => `
+  <section class="grp" style="--h: var(${h})">
+    <div class="grp-head"><div class="t">${esc(n)}</div><div class="d">${esc(d)}</div></div>
+    <ul class="list">
+      ${stranky.map(([sn, u, sd]) =>
+        `<li><a class="row" href="${esc(u)}"><span class="name"><span class="tag">Stránka</span>${esc(sn)}</span><span class="go" aria-hidden="true">→</span><span class="desc">${esc(sd)}</span></a></li>`).join("")}
+      ${wf.map(([f, wn, wd]) =>
+        `<li class="row wf" data-f="${esc(f)}">
+           <span class="name"><span class="tag">Workflow</span>${esc(wn)}</span>
+           <a class="btn" href="${GH}/actions/workflows/${esc(f)}" target="_blank" rel="noopener" aria-label="Spustit workflow ${esc(wn)}">Spustit</a>
+           <span class="desc">${esc(wd)}</span>
+           <span class="state"><span class="dot"></span><span class="txt">načítám…</span></span>
+         </li>`).join("")}
+    </ul>
+  </section>`).join("");
 
 function kdy(iso) {
   const s = (Date.now() - new Date(iso).getTime()) / 1000;
