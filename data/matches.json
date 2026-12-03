@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T02:21:05Z",
+  "generated": "2026-12-03T07:12:29Z",
   "teams": {
     "mdo": "Mladší dorost",
     "sdo": "Starší dorost",
@@ -646,15 +646,6 @@
       "round": null
     },
     {
-      "team": "u20",
-      "date": "2026-12-05",
-      "time": "13:00",
-      "home": false,
-      "opponent": "HC Oceláři Třinec",
-      "location": "Třinec, MINI WERK ARENA",
-      "round": 28
-    },
-    {
       "team": "mdo",
       "date": "2026-12-06",
       "time": "11:45",
@@ -814,6 +805,15 @@
       "home": false,
       "opponent": "HC Verva Litvínov",
       "location": "Litvínov, Zimní stadion Ivana Hlinky",
+      "round": 28
+    },
+    {
+      "team": "u20",
+      "date": "2027-01-13",
+      "time": "17:30",
+      "home": false,
+      "opponent": "HC Oceláři Třinec",
+      "location": "Třinec, MINI WERK ARENA",
       "round": 28
     },
     {
