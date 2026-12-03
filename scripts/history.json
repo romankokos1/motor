@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-03",
+    "changes": [],
+    "corrections": [
+      "📝 Klouček Milan: oprava statistik (+1Zás) — beze změny počtu zápasů"
+    ]
+  },
+  {
     "date": "2026-11-29",
     "changes": [
       "🏒 Kundrátek Tomáš: +1b (1A) → celkem 5b (0G 5A, 15 zápasů)",
@@ -96,13 +103,6 @@
     "corrections": [
       "📝 Štencel Jan: oprava statistik (+1A, +1B) — beze změny počtu zápasů",
       "📝 Bell Parker: oprava statistik (-1A, -1B) — beze změny počtu zápasů"
-    ]
-  },
-  {
-    "date": "2026-11-18",
-    "changes": [],
-    "corrections": [
-      "📝 Klouček Milan: oprava statistik (+1Zás) — beze změny počtu zápasů"
     ]
   }
 ]
