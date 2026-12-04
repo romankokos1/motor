@@ -15495,8 +15495,357 @@
    "cas": "18:00",
    "vysledek": "",
    "hokejcz_id": "2928426",
-   "sestava": null,
-   "sestava_cas": null,
+   "sestava": {
+    "A": {
+     "nazev": "Rytíři Kladno",
+     "hraci": [
+      {
+       "c": "1",
+       "jmeno": "BRÍZGALA Adam",
+       "post": "GK",
+       "hral": true
+      },
+      {
+       "c": "39",
+       "jmeno": "PAVLÁT Dominik",
+       "post": "GK",
+       "hral": false
+      },
+      {
+       "c": "5",
+       "jmeno": "KEMPNÝ Michal",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "8",
+       "jmeno": "HOUDEK Michal",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "25",
+       "jmeno": "RULÍK Adam",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "77",
+       "jmeno": "MENDEL Griffin Jameson",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "13",
+       "jmeno": "TOMEK Tomáš",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "37",
+       "jmeno": "PIETRONIRO Phil",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "15",
+       "jmeno": "MATĚJÍČEK Martin",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "28",
+       "jmeno": "AUDETTE Daniel",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "21",
+       "jmeno": "VIGNEAULT Samuel",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "67",
+       "jmeno": "KLIMA Kelly Philip",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "31",
+       "jmeno": "HRABÍK Kryštof",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "9",
+       "jmeno": "KONEČNÝ Jakub",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "93",
+       "jmeno": "ROBINS Tristen Nelson",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "59",
+       "jmeno": "KUBÍK Adam",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "97",
+       "jmeno": "PŘIKRYL Filip",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "20",
+       "jmeno": "OJAMÄKI Niko Juhani",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "88",
+       "jmeno": "FORMAN Miroslav",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "53",
+       "jmeno": "MARCEL Marcel",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "7",
+       "jmeno": "HLAVA Nicolas",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "19",
+       "jmeno": "RYŠAVÝ Martin",
+       "post": "F",
+       "hral": true
+      }
+     ],
+     "brankari": [
+      {
+       "c": "1",
+       "od": "00:00"
+      }
+     ],
+     "lavicka": [
+      {
+       "jmeno": "Radim Rulík",
+       "funkce": "Hlavní trenér"
+      },
+      {
+       "jmeno": "Tomáš Plekanec",
+       "funkce": "Asistent trenéra"
+      },
+      {
+       "jmeno": "Marek Židlický",
+       "funkce": "Asistent trenéra"
+      },
+      {
+       "jmeno": "Ondřej Pavelec",
+       "funkce": "Asistent trenéra"
+      },
+      {
+       "jmeno": "Jiří Jelínek",
+       "funkce": "Kustod"
+      },
+      {
+       "jmeno": "Marek Mudra",
+       "funkce": "Kustod"
+      },
+      {
+       "jmeno": "Radek Jirátko",
+       "funkce": "Vedoucí týmu"
+      },
+      {
+       "jmeno": "Tomáš Vyskočil",
+       "funkce": "Lékař"
+      }
+     ]
+    },
+    "B": {
+     "nazev": "BANES Motor České Budějovice",
+     "hraci": [
+      {
+       "c": "35",
+       "jmeno": "KLOUČEK Milan",
+       "post": "GK",
+       "hral": true
+      },
+      {
+       "c": "21",
+       "jmeno": "MAŘÍK Matyáš",
+       "post": "GK",
+       "hral": false
+      },
+      {
+       "c": "7",
+       "jmeno": "ŠTENCEL Jan",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "84",
+       "jmeno": "KUNDRÁTEK Tomáš",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "13",
+       "jmeno": "NEDOROST Václav",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "69",
+       "jmeno": "VRÁBLÍK Roman",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "8",
+       "jmeno": "NORDSÄTER Lucas",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "72",
+       "jmeno": "MCCORMACK Graeme",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "12",
+       "jmeno": "PÝCHA Pavel",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "95",
+       "jmeno": "OLESEN Nick Alexander",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "42",
+       "jmeno": "HOCH Štěpán",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "16",
+       "jmeno": "LANTOŠI Róbert",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "45",
+       "jmeno": "ORDOŠ Jan",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "88",
+       "jmeno": "BULÍŘ Michal",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "11",
+       "jmeno": "NOVÁK Pavel",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "64",
+       "jmeno": "POUR Jakub",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "92",
+       "jmeno": "BELL Parker",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "26",
+       "jmeno": "ZACHAR Marek",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "56",
+       "jmeno": "BERÁNEK Martin",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "20",
+       "jmeno": "TOMAN Matěj",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "22",
+       "jmeno": "KOLÁČEK Josef",
+       "post": "F",
+       "hral": true
+      }
+     ],
+     "brankari": [
+      {
+       "c": "35",
+       "od": "00:00"
+      }
+     ],
+     "lavicka": [
+      {
+       "jmeno": "Róbert Petrovický",
+       "funkce": "Hlavní trenér"
+      },
+      {
+       "jmeno": "David Vrbata",
+       "funkce": "Asistent trenéra"
+      },
+      {
+       "jmeno": "Valdemar Jiruš",
+       "funkce": "Asistent trenéra"
+      },
+      {
+       "jmeno": "Pavel Bláha",
+       "funkce": "Vedoucí týmu"
+      },
+      {
+       "jmeno": "Pavel Vlašic",
+       "funkce": "Kustod"
+      },
+      {
+       "jmeno": "Jiří Rotbauer",
+       "funkce": "Kustod"
+      },
+      {
+       "jmeno": "Stanislav Hrubec",
+       "funkce": "Asistent trenéra"
+      },
+      {
+       "jmeno": "Vendula Scheichlová",
+       "funkce": "Fyzioterapeut"
+      }
+     ]
+    }
+   },
+   "sestava_cas": "04.12.2026 19:18",
    "zapis": null
   },
   {
