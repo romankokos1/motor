@@ -193,11 +193,11 @@
   },
   "25": {
     "datum": "pátek 4.12.",
-    "cas": "18:00",
+    "cas": null,
     "misto": "Kladno, ČEZ STADION Kladno",
-    "odehrano": false,
+    "odehrano": true,
     "souper": "Kladno",
-    "vysledek": null
+    "vysledek": "1:2"
   },
   "26": {
     "datum": "neděle 6.12.",

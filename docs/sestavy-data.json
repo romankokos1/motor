@@ -1,5 +1,5 @@
 {
- "aktualizovano": "04.12.2026 15:48",
+ "aktualizovano": "05.12.2026 10:12",
  "zapasy": [
   {
    "kolo": 1,
@@ -15491,9 +15491,9 @@
    "datum": "pátek 4.12.",
    "domaci": "Kladno",
    "hoste": "České Budějovice",
-   "odehrano": false,
-   "cas": "18:00",
-   "vysledek": "",
+   "odehrano": true,
+   "cas": "",
+   "vysledek": "1:2",
    "hokejcz_id": "2928426",
    "sestava": {
     "A": {
@@ -15845,8 +15845,206 @@
      ]
     }
    },
-   "sestava_cas": "04.12.2026 19:18",
-   "zapis": null
+   "sestava_cas": null,
+   "zapis": {
+    "goly": [
+     {
+      "cas": "35:54",
+      "vteriny": 2154,
+      "tym": "BANES Motor České Budějovice",
+      "strelec": "Bell Parker",
+      "asistence": [
+       "Olesen Nick Alexander",
+       "Zachar Marek"
+      ],
+      "situace": "5/5",
+      "na_ledu_za": [
+       "Bell Parker",
+       "Olesen Nick Alexander",
+       "Zachar Marek",
+       "Mccormack Graeme",
+       "Nordsäter Lucas"
+      ],
+      "na_ledu_proti": [
+       "Robins Tristen Nelson",
+       "Forman Miroslav",
+       "Marcel Marcel",
+       "Mendel Griffin Jameson",
+       "Rulík Adam"
+      ]
+     },
+     {
+      "cas": "44:34",
+      "vteriny": 2674,
+      "tym": "Rytíři Kladno",
+      "strelec": "Tomek Tomáš",
+      "asistence": [
+       "Kubík Adam",
+       "Matějíček Martin"
+      ],
+      "situace": "5/5",
+      "na_ledu_za": [
+       "Kubík Adam",
+       "Pietroniro Phil",
+       "Konečný Jakub",
+       "Tomek Tomáš",
+       "Robins Tristen Nelson"
+      ],
+      "na_ledu_proti": [
+       "Mccormack Graeme",
+       "Hoch Štěpán",
+       "Bell Parker",
+       "Nordsäter Lucas",
+       "Lantoši Róbert"
+      ]
+     },
+     {
+      "cas": "45:18",
+      "vteriny": 2718,
+      "tym": "BANES Motor České Budějovice",
+      "strelec": "Zachar Marek",
+      "asistence": [],
+      "situace": "4/5",
+      "na_ledu_za": [
+       "Zachar Marek",
+       "Hoch Štěpán",
+       "Vráblík Roman",
+       "Mccormack Graeme"
+      ],
+      "na_ledu_proti": [
+       "Vigneault Samuel",
+       "Ojamäki Niko Juhani",
+       "Klima Kelly Philip",
+       "Robins Tristen Nelson",
+       "Audette Daniel"
+      ]
+     }
+    ],
+    "tresty": [
+     {
+      "cas": "30:14",
+      "vteriny": 1814,
+      "tym": "Rytíři Kladno",
+      "hrac": "Robins Tristen Nelson",
+      "min": "2",
+      "od": "30:14",
+      "do": "32:14",
+      "duvod": "vysoká hůl"
+     },
+     {
+      "cas": "41:00",
+      "vteriny": 2460,
+      "tym": "Rytíři Kladno",
+      "hrac": "Mendel Griffin Jameson",
+      "min": "2",
+      "od": "41:00",
+      "do": "43:00",
+      "duvod": "krosček"
+     },
+     {
+      "cas": "44:34",
+      "vteriny": 2674,
+      "tym": "BANES Motor České Budějovice",
+      "hrac": "lavička (HL)",
+      "min": "2",
+      "od": "44:34",
+      "do": "46:34",
+      "duvod": "ZHTV"
+     },
+     {
+      "cas": "51:53",
+      "vteriny": 3113,
+      "tym": "Rytíři Kladno",
+      "hrac": "Houdek Michal",
+      "min": "5",
+      "od": "51:53",
+      "do": "56:53",
+      "duvod": "bitka"
+     },
+     {
+      "cas": "51:53",
+      "vteriny": 3113,
+      "tym": "BANES Motor České Budějovice",
+      "hrac": "Olesen Nick Alexander",
+      "min": "5",
+      "od": "51:53",
+      "do": "56:53",
+      "duvod": "bitka"
+     }
+    ],
+    "nejlepsi": {
+     "A": {
+      "tym": "Rytíři Kladno",
+      "hrac": "Pietroniro Phil"
+     },
+     "B": {
+      "tym": "BANES Motor České Budějovice",
+      "hrac": "Zachar Marek"
+     }
+    },
+    "bez_brankare": {
+     "A": [
+      [
+       3499,
+       null
+      ]
+     ],
+     "B": [
+      [
+       3600,
+       null
+      ]
+     ]
+    },
+    "datum": "04.12.2026",
+    "rozhodci": {
+     "hlavni": [
+      "Antonín Jeřábek (BM82)",
+      "Matěj Sýkora"
+     ],
+     "carovi": [
+      "Tomáš Gerát",
+      "David Thuma"
+     ]
+    },
+    "divaci": "3876",
+    "tretiny": [
+     {
+      "tretina": "1",
+      "goly": [
+       0,
+       0
+      ],
+      "strely": [
+       9,
+       8
+      ]
+     },
+     {
+      "tretina": "2",
+      "goly": [
+       0,
+       1
+      ],
+      "strely": [
+       11,
+       11
+      ]
+     },
+     {
+      "tretina": "3",
+      "goly": [
+       1,
+       1
+      ],
+      "strely": [
+       5,
+       9
+      ]
+     }
+    ],
+    "najezdy": []
+   }
   },
   {
    "kolo": 26,
