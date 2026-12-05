@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T14:47:59Z",
+  "generated": "2026-12-05T15:34:40Z",
   "teams": {
     "mdo": "Mladší dorost",
     "sdo": "Starší dorost",
@@ -630,10 +630,10 @@
     {
       "team": "mdo",
       "date": "2026-12-05",
-      "time": "12:00",
+      "time": "11:15",
       "home": true,
       "opponent": "HC Verva Litvínov",
-      "location": "České Budějovice, Budvar aréna",
+      "location": "České Budějovice, Budvar aréna, II. LP",
       "round": 21
     },
     {
