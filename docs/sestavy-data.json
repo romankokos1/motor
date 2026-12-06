@@ -1,5 +1,5 @@
 {
- "aktualizovano": "06.12.2026 16:37",
+ "aktualizovano": "06.12.2026 19:18",
  "zapasy": [
   {
    "kolo": 1,
@@ -16051,9 +16051,9 @@
    "datum": "neděle 6.12.",
    "domaci": "České Budějovice",
    "hoste": "Třinec",
-   "odehrano": false,
-   "cas": "16:00",
-   "vysledek": "",
+   "odehrano": true,
+   "cas": "",
+   "vysledek": "1:3",
    "hokejcz_id": "2928430",
    "sestava": {
     "A": {
@@ -16393,8 +16393,242 @@
      ]
     }
    },
-   "sestava_cas": "06.12.2026 19:11",
-   "zapis": null
+   "sestava_cas": null,
+   "zapis": {
+    "goly": [
+     {
+      "cas": "24:09",
+      "vteriny": 1449,
+      "tym": "HC Oceláři Třinec",
+      "strelec": "Růžička Martin",
+      "asistence": [
+       "Kovařčík Ondřej",
+       "Nestrašil Andrej"
+      ],
+      "situace": "5/4",
+      "na_ledu_za": [
+       "Růžička Martin",
+       "Voženílek Daniel",
+       "Kovařčík Ondřej",
+       "Nestrašil Andrej",
+       "Adámek Marian"
+      ],
+      "na_ledu_proti": [
+       "Toman Matěj",
+       "Kundrátek Tomáš",
+       "Štencel Jan",
+       "Zachar Marek"
+      ]
+     },
+     {
+      "cas": "29:27",
+      "vteriny": 1767,
+      "tym": "BANES Motor České Budějovice",
+      "strelec": "Bell Parker",
+      "asistence": [
+       "Olesen Nick Alexander",
+       "Štencel Jan"
+      ],
+      "situace": "5/4",
+      "na_ledu_za": [
+       "Bell Parker",
+       "Olesen Nick Alexander",
+       "Ordoš Jan",
+       "Lantoši Róbert",
+       "Štencel Jan"
+      ],
+      "na_ledu_proti": [
+       "Kovařčík Michal",
+       "Kurovský Daniel",
+       "Aubrecht David",
+       "Musil David"
+      ]
+     },
+     {
+      "cas": "58:11",
+      "vteriny": 3491,
+      "tym": "HC Oceláři Třinec",
+      "strelec": "Kovařčík Ondřej",
+      "asistence": [
+       "Kovařčík Michal",
+       "Nestrašil Andrej"
+      ],
+      "situace": "5/5",
+      "na_ledu_za": [
+       "Pyrochta Filip",
+       "Kovařčík Ondřej",
+       "Adámek Marian",
+       "Nestrašil Andrej",
+       "Kovařčík Michal"
+      ],
+      "na_ledu_proti": [
+       "Beránek Martin",
+       "Vráblík Roman",
+       "Koláček Josef",
+       "Nedorost Václav",
+       "Toman Matěj"
+      ]
+     },
+     {
+      "cas": "58:45",
+      "vteriny": 3525,
+      "tym": "HC Oceláři Třinec",
+      "strelec": "Kubiesa Matěj",
+      "asistence": [
+       "Pyrochta Filip",
+       "Adámek Marian"
+      ],
+      "situace": "5/5",
+      "na_ledu_za": [
+       "Voženílek Daniel",
+       "Adámek Marian",
+       "Pyrochta Filip",
+       "Kubiesa Matěj",
+       "Růžička Martin"
+      ],
+      "na_ledu_proti": [
+       "Olesen Nick Alexander",
+       "Lantoši Róbert",
+       "Beránek Martin",
+       "Štencel Jan",
+       "Mccormack Graeme",
+       "Bell Parker"
+      ]
+     }
+    ],
+    "tresty": [
+     {
+      "cas": "13:11",
+      "vteriny": 791,
+      "tym": "HC Oceláři Třinec",
+      "hrac": "Koch Patrik",
+      "min": "2",
+      "od": "13:11",
+      "do": "15:11",
+      "duvod": "sekání"
+     },
+     {
+      "cas": "23:32",
+      "vteriny": 1412,
+      "tym": "BANES Motor České Budějovice",
+      "hrac": "Koláček Josef",
+      "min": "2",
+      "od": "23:32",
+      "do": "24:09",
+      "duvod": "podrážení"
+     },
+     {
+      "cas": "27:38",
+      "vteriny": 1658,
+      "tym": "HC Oceláři Třinec",
+      "hrac": "Koch Patrik",
+      "min": "2",
+      "od": "27:38",
+      "do": "29:27",
+      "duvod": "držení"
+     },
+     {
+      "cas": "33:20",
+      "vteriny": 2000,
+      "tym": "BANES Motor České Budějovice",
+      "hrac": "Koláček Josef",
+      "min": "2",
+      "od": "33:20",
+      "do": "35:20",
+      "duvod": "vysoká hůl"
+     },
+     {
+      "cas": "43:32",
+      "vteriny": 2612,
+      "tym": "BANES Motor České Budějovice",
+      "hrac": "Novák Pavel",
+      "min": "2",
+      "od": "43:32",
+      "do": "45:32",
+      "duvod": "podrážení"
+     }
+    ],
+    "nejlepsi": {
+     "A": {
+      "tym": "BANES Motor České Budějovice",
+      "hrac": "Bell Parker"
+     },
+     "B": {
+      "tym": "HC Oceláři Třinec",
+      "hrac": "Nestrašil Andrej"
+     }
+    },
+    "bez_brankare": {
+     "A": [
+      [
+       3520,
+       3525
+      ],
+      [
+       3535,
+       3595
+      ],
+      [
+       3600,
+       null
+      ]
+     ],
+     "B": [
+      [
+       3600,
+       null
+      ]
+     ]
+    },
+    "datum": "06.12.2026",
+    "rozhodci": {
+     "hlavni": [
+      "Adam Kika",
+      "Tomáš Mejzlík"
+     ],
+     "carovi": [
+      "Lukáš Rampír",
+      "Michal Zíka"
+     ]
+    },
+    "divaci": "6290",
+    "tretiny": [
+     {
+      "tretina": "1",
+      "goly": [
+       0,
+       0
+      ],
+      "strely": [
+       7,
+       9
+      ]
+     },
+     {
+      "tretina": "2",
+      "goly": [
+       1,
+       1
+      ],
+      "strely": [
+       5,
+       15
+      ]
+     },
+     {
+      "tretina": "3",
+      "goly": [
+       0,
+       2
+      ],
+      "strely": [
+       7,
+       15
+      ]
+     }
+    ],
+    "najezdy": []
+   }
   },
   {
    "kolo": 23,

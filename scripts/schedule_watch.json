@@ -201,11 +201,11 @@
   },
   "26": {
     "datum": "neděle 6.12.",
-    "cas": "16:00",
+    "cas": null,
     "misto": "České Budějovice, Budvar aréna",
-    "odehrano": false,
+    "odehrano": true,
     "souper": "Třinec",
-    "vysledek": null
+    "vysledek": "1:3"
   },
   "27": {
     "datum": "pátek 18.12.",
