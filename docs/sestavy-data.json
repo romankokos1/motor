@@ -16055,8 +16055,345 @@
    "cas": "16:00",
    "vysledek": "",
    "hokejcz_id": "2928430",
-   "sestava": null,
-   "sestava_cas": null,
+   "sestava": {
+    "A": {
+     "nazev": "BANES Motor České Budějovice",
+     "hraci": [
+      {
+       "c": "35",
+       "jmeno": "KLOUČEK Milan",
+       "post": "GK",
+       "hral": true
+      },
+      {
+       "c": "2",
+       "jmeno": "STRMEŇ Jan",
+       "post": "GK",
+       "hral": false
+      },
+      {
+       "c": "7",
+       "jmeno": "ŠTENCEL Jan",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "84",
+       "jmeno": "KUNDRÁTEK Tomáš",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "8",
+       "jmeno": "NORDSÄTER Lucas",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "72",
+       "jmeno": "MCCORMACK Graeme",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "69",
+       "jmeno": "VRÁBLÍK Roman",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "13",
+       "jmeno": "NEDOROST Václav",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "12",
+       "jmeno": "PÝCHA Pavel",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "95",
+       "jmeno": "OLESEN Nick Alexander",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "42",
+       "jmeno": "HOCH Štěpán",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "16",
+       "jmeno": "LANTOŠI Róbert",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "26",
+       "jmeno": "ZACHAR Marek",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "92",
+       "jmeno": "BELL Parker",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "64",
+       "jmeno": "POUR Jakub",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "45",
+       "jmeno": "ORDOŠ Jan",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "88",
+       "jmeno": "BULÍŘ Michal",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "11",
+       "jmeno": "NOVÁK Pavel",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "56",
+       "jmeno": "BERÁNEK Martin",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "20",
+       "jmeno": "TOMAN Matěj",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "22",
+       "jmeno": "KOLÁČEK Josef",
+       "post": "F",
+       "hral": true
+      }
+     ],
+     "brankari": [
+      {
+       "c": "35",
+       "od": "00:00"
+      }
+     ],
+     "lavicka": [
+      {
+       "jmeno": "Róbert Petrovický",
+       "funkce": "Hlavní trenér"
+      },
+      {
+       "jmeno": "Valdemar Jiruš",
+       "funkce": "Asistent trenéra"
+      },
+      {
+       "jmeno": "Pavel Bláha",
+       "funkce": "Vedoucí týmu"
+      },
+      {
+       "jmeno": "Pavel Vlašic",
+       "funkce": "Kustod"
+      },
+      {
+       "jmeno": "Jiří Rotbauer",
+       "funkce": "Kustod"
+      },
+      {
+       "jmeno": "Stanislav Hrubec",
+       "funkce": "Trenér brankářů"
+      },
+      {
+       "jmeno": "Zdeněk Vodička",
+       "funkce": "Lékař"
+      },
+      {
+       "jmeno": "David Vrbata",
+       "funkce": "Asistent trenéra"
+      }
+     ]
+    },
+    "B": {
+     "nazev": "HC Oceláři Třinec",
+     "hraci": [
+      {
+       "c": "2",
+       "jmeno": "MAZANEC Marek",
+       "post": "GK",
+       "hral": true
+      },
+      {
+       "c": "90",
+       "jmeno": "KACETL Ondřej",
+       "post": "GK",
+       "hral": false
+      },
+      {
+       "c": "24",
+       "jmeno": "PYROCHTA Filip",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "55",
+       "jmeno": "ADÁMEK Marian",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "64",
+       "jmeno": "KOCH Patrik",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "66",
+       "jmeno": "AUBRECHT David",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "72",
+       "jmeno": "PRŮŠEK Pavel",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "6",
+       "jmeno": "MUSIL David",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "34",
+       "jmeno": "KOVAŘČÍK Ondřej",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "87",
+       "jmeno": "KOVAŘČÍK Michal",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "94",
+       "jmeno": "NESTRAŠIL Andrej",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "18",
+       "jmeno": "FLYNN Oscar",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "79",
+       "jmeno": "HUDÁČEK Libor",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "56",
+       "jmeno": "DAŇO Marko",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "9",
+       "jmeno": "KUBIESA Matěj",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "96",
+       "jmeno": "VOŽENÍLEK Daniel",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "27",
+       "jmeno": "RŮŽIČKA Martin",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "19",
+       "jmeno": "HREHORČÁK Patrik",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "40",
+       "jmeno": "ROMAN Miloš",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "43",
+       "jmeno": "KUROVSKÝ Daniel",
+       "post": "F",
+       "hral": true
+      }
+     ],
+     "brankari": [
+      {
+       "c": "2",
+       "od": "00:00"
+      }
+     ],
+     "lavicka": [
+      {
+       "jmeno": "Boris Žabka",
+       "funkce": "Hlavní trenér"
+      },
+      {
+       "jmeno": "Jiří Raszka",
+       "funkce": "Asistent trenéra"
+      },
+      {
+       "jmeno": "Vladimír Dravecký",
+       "funkce": "Asistent trenéra"
+      },
+      {
+       "jmeno": "Petr Srbecký",
+       "funkce": "Masér"
+      },
+      {
+       "jmeno": "Michael Bujňák",
+       "funkce": "Kustod"
+      },
+      {
+       "jmeno": "Tomáš Sikora",
+       "funkce": "Fyzioterapeut"
+      },
+      {
+       "jmeno": "Pavel Smelík",
+       "funkce": "Kustod"
+      },
+      {
+       "jmeno": "Jaroslav Kameš",
+       "funkce": "Vedoucí týmu"
+      }
+     ]
+    }
+   },
+   "sestava_cas": "06.12.2026 19:11",
    "zapis": null
   },
   {
