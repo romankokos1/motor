@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T15:37:25Z",
+  "generated": "2026-12-08T18:19:35Z",
   "teams": {
     "mdo": "Mladší dorost",
     "sdo": "Starší dorost",
@@ -756,7 +756,7 @@
     {
       "team": "u20",
       "date": "2027-01-07",
-      "time": "15:30",
+      "time": "18:00",
       "home": false,
       "opponent": "HC Slavia Praha",
       "location": "Praha, Zimní stadion Eden",
