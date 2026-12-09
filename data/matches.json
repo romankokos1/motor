@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T18:19:35Z",
+  "generated": "2026-12-09T20:52:50Z",
   "teams": {
     "mdo": "Mladší dorost",
     "sdo": "Starší dorost",
@@ -916,15 +916,6 @@
       "round": null
     },
     {
-      "team": "sdo",
-      "date": "2027-01-30",
-      "time": "12:00",
-      "home": false,
-      "opponent": "BK Mladá Boleslav",
-      "location": "Mladá Boleslav, ŠKOENERGO Aréna",
-      "round": null
-    },
-    {
       "team": "u20",
       "date": "2027-01-30",
       "time": "12:00",
@@ -932,6 +923,15 @@
       "opponent": "Rytíři Kladno",
       "location": "České Budějovice, Budvar aréna",
       "round": 41
+    },
+    {
+      "team": "sdo",
+      "date": "2027-01-30",
+      "time": "13:00",
+      "home": false,
+      "opponent": "BK Mladá Boleslav",
+      "location": "Mladá Boleslav, ŠKOENERGO Aréna",
+      "round": null
     },
     {
       "team": "u20",
