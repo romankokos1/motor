@@ -1,5 +1,5 @@
 {
- "aktualizovano": "09.12.2026 21:53",
+ "aktualizovano": "10.12.2026 21:57",
  "zapasy": [
   {
    "kolo": 1,
@@ -15677,16 +15677,16 @@
      "nazev": "BANES Motor České Budějovice",
      "hraci": [
       {
+       "c": "2",
+       "jmeno": "STRMEŇ Jan",
+       "post": "GK",
+       "hral": false
+      },
+      {
        "c": "35",
        "jmeno": "KLOUČEK Milan",
        "post": "GK",
        "hral": true
-      },
-      {
-       "c": "21",
-       "jmeno": "MAŘÍK Matyáš",
-       "post": "GK",
-       "hral": false
       },
       {
        "c": "7",
@@ -15891,11 +15891,11 @@
        "Robins Tristen Nelson"
       ],
       "na_ledu_proti": [
-       "Mccormack Graeme",
-       "Hoch Štěpán",
        "Bell Parker",
        "Nordsäter Lucas",
-       "Lantoši Róbert"
+       "Lantoši Róbert",
+       "Olesen Nick Alexander",
+       "Pýcha Pavel"
       ]
      },
      {
@@ -15985,7 +15985,7 @@
     "bez_brankare": {
      "A": [
       [
-       3499,
+       3493,
        null
       ]
      ],

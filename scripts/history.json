@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-10",
+    "changes": [
+      "🔁 25. kolo — zápis opraven: góly, sestavy, hra bez brankáře"
+    ],
+    "corrections": []
+  },
+  {
     "date": "2026-12-06",
     "changes": [
       "🏒 Štencel Jan: +1b (1A) → celkem 20b (5G 15A, 25 zápasů)",
@@ -85,25 +92,6 @@
       "🚑 22. kolo — na soupisce chyběli: Ahl Filip, Andersen Ole Einar, Drančák Samuel, Krastenbergs Renars, Lev Jakub, Mařík Matyáš, Pýcha Pavel, Strmeň Jan, Vála Ondřej",
       "↩️ Klouček Milan: návrat do sestavy po 1 zápase (22. kolo)",
       "↩️ Hoch Štěpán: návrat do sestavy po 1 zápase (22. kolo)"
-    ],
-    "corrections": []
-  },
-  {
-    "date": "2026-11-22",
-    "changes": [
-      "🏒 Štencel Jan: +1b (1A) → celkem 16b (4G 12A, 21 zápasů)",
-      "🏒 McCormack Graeme: +1b (1A) → celkem 2b (0G 2A, 6 zápasů)",
-      "🏒 Lantoši Róbert: +1b (1A) → celkem 21b (3G 18A, 21 zápasů)",
-      "🏒 Olesen Nick Alexander: +3b (3G) → celkem 19b (13G 6A, 20 zápasů)",
-      "🏒 Bell Parker: +1b (1G) → celkem 9b (7G 2A, 18 zápasů)",
-      "🏒 Koláček Josef: +1b (1A) → celkem 8b (4G 4A, 13 zápasů)",
-      "🏒 Bulíř Michal: +1b (1A) → celkem 6b (1G 5A, 20 zápasů)",
-      "🆕 Nový hráč v tabulce: Drančák Samuel — debut: 1 zápas, 0G 0A, 0b",
-      "▫️ Bez bodu odehráli zápas (12): Ahl Filip, Beránek Martin, Hejduk Marek, Kachyňa Ondřej, Kundrátek Tomáš, Nedorost Václav, Nordsäter Lucas, Ordoš Jan, Pour Jakub, Toman Matěj, Vráblík Roman, Zachar Marek",
-      "🥅 Mařík Matyáš: odchytal další zápas — 91.9% úspěšnost, 2.33 průměr (6 zápasů celkem)",
-      "⭐ 21. kolo — nejlepší hráči: Motor: Olesen Nick Alexander · soupeř: Vondráček Tomáš",
-      "🚑 21. kolo — na soupisce chyběli: Andersen Ole Einar, Hoch Štěpán, Klouček Milan, Krastenbergs Renars, Lev Jakub, Pýcha Pavel, Strmeň Jan, Vála Ondřej",
-      "↩️ Mařík Matyáš: návrat do sestavy po 4 zápasech (21. kolo)"
     ],
     "corrections": []
   }
