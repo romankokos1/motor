@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T22:36:46Z",
+  "generated": "2026-12-11T23:25:34Z",
   "teams": {
     "mdo": "Mladší dorost",
     "sdo": "Starší dorost",
@@ -774,7 +774,7 @@
     {
       "team": "u20",
       "date": "2027-01-09",
-      "time": "12:00",
+      "time": "15:30",
       "home": true,
       "opponent": "HC Verva Litvínov",
       "location": "České Budějovice, Budvar aréna",
@@ -828,7 +828,7 @@
     {
       "team": "u20",
       "date": "2027-01-16",
-      "time": "12:00",
+      "time": "12:15",
       "home": true,
       "opponent": "HC Dynamo Pardubice",
       "location": "České Budějovice, Budvar aréna",
@@ -873,7 +873,7 @@
     {
       "team": "u20",
       "date": "2027-01-23",
-      "time": "12:00",
+      "time": "12:15",
       "home": true,
       "opponent": "BK Mladá Boleslav",
       "location": "České Budějovice, Budvar aréna",
@@ -909,7 +909,7 @@
     {
       "team": "u20",
       "date": "2027-01-30",
-      "time": "12:00",
+      "time": "12:15",
       "home": true,
       "opponent": "Rytíři Kladno",
       "location": "České Budějovice, Budvar aréna",
