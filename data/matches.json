@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T23:25:34Z",
+  "generated": "2026-12-12T22:06:23Z",
   "teams": {
     "mdo": "Mladší dorost",
     "sdo": "Starší dorost",
@@ -729,7 +729,7 @@
     {
       "team": "sdo",
       "date": "2027-01-03",
-      "time": "12:00",
+      "time": "15:00",
       "home": true,
       "opponent": "HC Tábor",
       "location": "České Budějovice, Budvar aréna",
