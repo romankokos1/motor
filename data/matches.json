@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T21:29:25Z",
+  "generated": "2026-12-15T01:34:48Z",
   "teams": {
     "mdo": "Mladší dorost",
     "sdo": "Starší dorost",
@@ -736,6 +736,15 @@
       "round": null
     },
     {
+      "team": "mdo",
+      "date": "2027-01-07",
+      "time": "17:30",
+      "home": true,
+      "opponent": "BYD Energie Karlovy Vary",
+      "location": "České Budějovice, Budvar aréna",
+      "round": 27
+    },
+    {
       "team": "u20",
       "date": "2027-01-07",
       "time": "18:00",
@@ -747,28 +756,19 @@
     {
       "team": "sdo",
       "date": "2027-01-08",
-      "time": "15:30",
+      "time": "17:45",
       "home": true,
       "opponent": "HC ZUBR Přerov",
-      "location": "České Budějovice, Budvar aréna",
+      "location": "České Budějovice, Budvar aréna, II. LP",
       "round": null
-    },
-    {
-      "team": "mdo",
-      "date": "2027-01-09",
-      "time": "12:00",
-      "home": true,
-      "opponent": "BYD Energie Karlovy Vary",
-      "location": "České Budějovice, Budvar aréna",
-      "round": 27
     },
     {
       "team": "sdo",
       "date": "2027-01-09",
-      "time": "12:00",
+      "time": "12:15",
       "home": true,
       "opponent": "PSG Berani Zlín",
-      "location": "České Budějovice, Budvar aréna",
+      "location": "České Budějovice, Budvar aréna, II. LP",
       "round": null
     },
     {
@@ -862,15 +862,6 @@
       "round": null
     },
     {
-      "team": "sdo",
-      "date": "2027-01-23",
-      "time": "12:00",
-      "home": true,
-      "opponent": "BYD Energie Karlovy Vary",
-      "location": "České Budějovice, Budvar aréna",
-      "round": null
-    },
-    {
       "team": "u20",
       "date": "2027-01-23",
       "time": "12:15",
@@ -878,6 +869,15 @@
       "opponent": "BK Mladá Boleslav",
       "location": "České Budějovice, Budvar aréna",
       "round": 39
+    },
+    {
+      "team": "sdo",
+      "date": "2027-01-23",
+      "time": "15:30",
+      "home": true,
+      "opponent": "BYD Energie Karlovy Vary",
+      "location": "České Budějovice, Budvar aréna",
+      "round": null
     },
     {
       "team": "u20",
