@@ -1,5 +1,5 @@
 {
- "aktualizovano": "15.12.2026 02:35",
+ "aktualizovano": "16.12.2026 02:18",
  "zapasy": [
   {
    "kolo": 1,
@@ -16638,7 +16638,7 @@
    "odehrano": false,
    "cas": "18:00",
    "vysledek": "",
-   "hokejcz_id": "2928411",
+   "hokejcz_id": null,
    "sestava": null,
    "sestava_cas": null,
    "zapis": null
@@ -16651,7 +16651,7 @@
    "odehrano": false,
    "cas": "17:30",
    "vysledek": "",
-   "hokejcz_id": "2928438",
+   "hokejcz_id": null,
    "sestava": null,
    "sestava_cas": null,
    "zapis": null
@@ -16664,7 +16664,7 @@
    "odehrano": false,
    "cas": "16:00",
    "vysledek": "",
-   "hokejcz_id": "2928448",
+   "hokejcz_id": null,
    "sestava": null,
    "sestava_cas": null,
    "zapis": null
@@ -16677,7 +16677,7 @@
    "odehrano": false,
    "cas": "17:30",
    "vysledek": "",
-   "hokejcz_id": "2928454",
+   "hokejcz_id": null,
    "sestava": null,
    "sestava_cas": null,
    "zapis": null
@@ -16690,7 +16690,7 @@
    "odehrano": false,
    "cas": "16:00",
    "vysledek": "",
-   "hokejcz_id": "2928462",
+   "hokejcz_id": null,
    "sestava": null,
    "sestava_cas": null,
    "zapis": null
@@ -16703,7 +16703,7 @@
    "odehrano": false,
    "cas": "17:30",
    "vysledek": "",
-   "hokejcz_id": "2928467",
+   "hokejcz_id": null,
    "sestava": null,
    "sestava_cas": null,
    "zapis": null
@@ -16716,7 +16716,7 @@
    "odehrano": false,
    "cas": "18:00",
    "vysledek": "",
-   "hokejcz_id": "2928472",
+   "hokejcz_id": null,
    "sestava": null,
    "sestava_cas": null,
    "zapis": null
@@ -16729,7 +16729,7 @@
    "odehrano": false,
    "cas": "16:00",
    "vysledek": "",
-   "hokejcz_id": "2928481",
+   "hokejcz_id": null,
    "sestava": null,
    "sestava_cas": null,
    "zapis": null
@@ -16742,7 +16742,7 @@
    "odehrano": false,
    "cas": "16:30",
    "vysledek": "",
-   "hokejcz_id": "2928497",
+   "hokejcz_id": null,
    "sestava": null,
    "sestava_cas": null,
    "zapis": null
@@ -16755,7 +16755,7 @@
    "odehrano": false,
    "cas": "18:00",
    "vysledek": "",
-   "hokejcz_id": "2928492",
+   "hokejcz_id": null,
    "sestava": null,
    "sestava_cas": null,
    "zapis": null
@@ -16768,7 +16768,7 @@
    "odehrano": false,
    "cas": "17:30",
    "vysledek": "",
-   "hokejcz_id": "2928502",
+   "hokejcz_id": null,
    "sestava": null,
    "sestava_cas": null,
    "zapis": null
@@ -16781,7 +16781,7 @@
    "odehrano": false,
    "cas": "16:00",
    "vysledek": "",
-   "hokejcz_id": "2928509",
+   "hokejcz_id": null,
    "sestava": null,
    "sestava_cas": null,
    "zapis": null
@@ -16794,7 +16794,7 @@
    "odehrano": false,
    "cas": "17:30",
    "vysledek": "",
-   "hokejcz_id": "2928517",
+   "hokejcz_id": null,
    "sestava": null,
    "sestava_cas": null,
    "zapis": null
@@ -16807,7 +16807,7 @@
    "odehrano": false,
    "cas": "15:00",
    "vysledek": "",
-   "hokejcz_id": "2928521",
+   "hokejcz_id": null,
    "sestava": null,
    "sestava_cas": null,
    "zapis": null
@@ -16820,7 +16820,7 @@
    "odehrano": false,
    "cas": "17:30",
    "vysledek": "",
-   "hokejcz_id": "2928529",
+   "hokejcz_id": null,
    "sestava": null,
    "sestava_cas": null,
    "zapis": null
@@ -16833,7 +16833,7 @@
    "odehrano": false,
    "cas": "17:30",
    "vysledek": "",
-   "hokejcz_id": "2928539",
+   "hokejcz_id": null,
    "sestava": null,
    "sestava_cas": null,
    "zapis": null
@@ -16846,7 +16846,7 @@
    "odehrano": false,
    "cas": "17:00",
    "vysledek": "",
-   "hokejcz_id": "2928545",
+   "hokejcz_id": null,
    "sestava": null,
    "sestava_cas": null,
    "zapis": null
@@ -16859,7 +16859,7 @@
    "odehrano": false,
    "cas": "17:30",
    "vysledek": "",
-   "hokejcz_id": "2928553",
+   "hokejcz_id": null,
    "sestava": null,
    "sestava_cas": null,
    "zapis": null
@@ -16872,7 +16872,7 @@
    "odehrano": false,
    "cas": "17:30",
    "vysledek": "",
-   "hokejcz_id": "2928558",
+   "hokejcz_id": null,
    "sestava": null,
    "sestava_cas": null,
    "zapis": null
@@ -16885,7 +16885,7 @@
    "odehrano": false,
    "cas": "16:00",
    "vysledek": "",
-   "hokejcz_id": "2928563",
+   "hokejcz_id": null,
    "sestava": null,
    "sestava_cas": null,
    "zapis": null
@@ -16898,7 +16898,7 @@
    "odehrano": false,
    "cas": "17:30",
    "vysledek": "",
-   "hokejcz_id": "2928572",
+   "hokejcz_id": null,
    "sestava": null,
    "sestava_cas": null,
    "zapis": null
@@ -16911,7 +16911,7 @@
    "odehrano": false,
    "cas": "17:30",
    "vysledek": "",
-   "hokejcz_id": "2928583",
+   "hokejcz_id": null,
    "sestava": null,
    "sestava_cas": null,
    "zapis": null
@@ -16924,7 +16924,7 @@
    "odehrano": false,
    "cas": "17:00",
    "vysledek": "",
-   "hokejcz_id": "2928588",
+   "hokejcz_id": null,
    "sestava": null,
    "sestava_cas": null,
    "zapis": null
@@ -16937,7 +16937,7 @@
    "odehrano": false,
    "cas": "18:00",
    "vysledek": "",
-   "hokejcz_id": "2928593",
+   "hokejcz_id": null,
    "sestava": null,
    "sestava_cas": null,
    "zapis": null
@@ -16950,7 +16950,7 @@
    "odehrano": false,
    "cas": "17:00",
    "vysledek": "",
-   "hokejcz_id": "2928600",
+   "hokejcz_id": null,
    "sestava": null,
    "sestava_cas": null,
    "zapis": null
@@ -16963,7 +16963,7 @@
    "odehrano": false,
    "cas": "17:30",
    "vysledek": "",
-   "hokejcz_id": "2928608",
+   "hokejcz_id": null,
    "sestava": null,
    "sestava_cas": null,
    "zapis": null
@@ -16976,7 +16976,7 @@
    "odehrano": false,
    "cas": "17:30",
    "vysledek": "",
-   "hokejcz_id": "2928612",
+   "hokejcz_id": null,
    "sestava": null,
    "sestava_cas": null,
    "zapis": null
