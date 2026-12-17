@@ -177,11 +177,11 @@
   },
   "23": {
     "datum": "středa 16.12.",
-    "cas": "18:00",
+    "cas": null,
     "misto": "Liberec, Home Credit Arena",
-    "odehrano": false,
+    "odehrano": true,
     "souper": "Liberec",
-    "vysledek": null
+    "vysledek": "7:0"
   },
   "24": {
     "datum": "neděle 29.11.",

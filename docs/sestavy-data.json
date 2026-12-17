@@ -1,5 +1,5 @@
 {
- "aktualizovano": "16.12.2026 18:12",
+ "aktualizovano": "17.12.2026 12:44",
  "zapasy": [
   {
    "kolo": 1,
@@ -16635,9 +16635,9 @@
    "datum": "středa 16.12.",
    "domaci": "Liberec",
    "hoste": "České Budějovice",
-   "odehrano": false,
-   "cas": "18:00",
-   "vysledek": "",
+   "odehrano": true,
+   "cas": "",
+   "vysledek": "7:0",
    "hokejcz_id": null,
    "sestava": null,
    "sestava_cas": null,

@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-17",
+    "changes": [
+      "▫️ Bez bodu odehráli zápas (19): Bell Parker, Beránek Martin, Bulíř Michal, Hoch Štěpán, Kachyňa Ondřej, Koláček Josef, Lantoši Róbert, McCormack Graeme, Nedorost Václav, Nordsäter Lucas, Novák Pavel, Olesen Nick Alexander, Ordoš Jan, Pour Jakub, Pýcha Pavel, Toman Matěj, Vráblík Roman, Zachar Marek, Štencel Jan",
+      "🥅 Klouček Milan: odchytal další zápas — 92.6% úspěšnost, 2.46 průměr (18 zápasů celkem)",
+      "🥅 Strmeň Jan: odchytal další zápas — 91.3% úspěšnost, 3.32 průměr (6 zápasů celkem)"
+    ],
+    "corrections": []
+  },
+  {
     "date": "2026-12-11",
     "changes": [],
     "corrections": [
@@ -72,19 +81,5 @@
       "↩️ Lev Jakub: návrat do sestavy po 5 zápasech (24. kolo)"
     ],
     "corrections": []
-  },
-  {
-    "date": "2026-11-26",
-    "changes": [
-      "🔁 18. kolo — zápis opraven: góly",
-      "🔁 20. kolo — zápis opraven: góly, tresty",
-      "🔁 21. kolo — zápis opraven: góly",
-      "🔁 22. kolo — zápis opraven: góly"
-    ],
-    "corrections": [
-      "📝 Štencel Jan: oprava statistik (+1A, +1B) — beze změny počtu zápasů",
-      "📝 Lantoši Róbert: oprava statistik (+1A, +1B) — beze změny počtu zápasů",
-      "📝 Mařík Matyáš: oprava statistik (-3Zás) — beze změny počtu zápasů"
-    ]
   }
 ]
