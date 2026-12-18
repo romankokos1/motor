@@ -1192,7 +1192,7 @@ def fetch_hokejcz_matches() -> list:
     return matches
 
 
-def find_hokejcz_id(game: dict, hokejcz_matches: list) -> str | None:
+def find_hokejcz_id(game: dict, hokejcz_matches: list, pouzita: set | None = None) -> str | None:
     """Najde hokejczId pro dané kolo (dict z parse_schedule_page) podle
     data. Jména týmů se záměrně neporovnávají — hokej.cz a hcmotor.cz
     pro stejný klub často používají jiný název (sponzorské jméno vs.
@@ -1207,7 +1207,29 @@ def find_hokejcz_id(game: dict, hokejcz_matches: list) -> str | None:
     for m in hokejcz_matches:
         if m["den"] == den and m["mesic"] == mesic:
             return m["id"]
+    # Záloha pro přeložený zápas: uložená ID mají původní termín, takže datum
+    # nesedí. Hledá se dosud nepoužité ID se stejným soupeřem; bere se jen
+    # jednoznačná shoda.
+    souper = _norm_txt(_souper(game) if "domaci" in game else game.get("souper"))
+    if souper:
+        kandidati = [m for m in hokejcz_matches
+                     if m["id"] not in (pouzita or set())
+                     and souper in _norm_txt(m["domaci"] + " " + m["hoste"])]
+        # přeložený zápas se hrál PO původním termínu → jen ID s dřívějším datem
+        def _klic(d, m_):
+            return (m_ < 7, m_, d)
+        kandidati = [m for m in kandidati if _klic(m["den"], m["mesic"]) <= _klic(den, mesic)]
+        if len(kandidati) == 1:
+            print(f"Zápis: {game['kolo']}. kolo — datum v seznamu ID nesedí, "
+                  f"použito ID {kandidati[0]['id']} podle soupeře.")
+            return kandidati[0]["id"]
     return None
+
+
+def _norm_txt(t) -> str:
+    import unicodedata
+    t = unicodedata.normalize("NFKD", str(t or "")).encode("ascii", "ignore").decode()
+    return re.sub(r"\s+", " ", t.lower()).strip()
 
 
 def _zapis_time_to_seconds(t: str) -> int:
@@ -1713,7 +1735,8 @@ def update_zapis_state(state: dict, games: list) -> dict:
     stazeno = 0
     for game in chybi[:ZAPIS_MAX_PER_RUN]:
         try:
-            hokejcz_id = find_hokejcz_id(game, hokejcz_matches)
+            hokejcz_id = find_hokejcz_id(game, hokejcz_matches,
+                                         {str(z.get("hokejcz_id")) for z in zapasy.values()})
             if not hokejcz_id:
                 print(f"Zápis: nepodařilo se dohledat hokejczId pro {game['kolo']}. kolo.")
                 continue
