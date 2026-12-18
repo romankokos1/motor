@@ -1,5 +1,5 @@
 {
- "aktualizovano": "18.12.2026 13:41",
+ "aktualizovano": "18.12.2026 20:56",
  "zapasy": [
   {
    "kolo": 1,
@@ -16648,9 +16648,9 @@
    "datum": "pátek 18.12.",
    "domaci": "České Budějovice",
    "hoste": "Mladá Boleslav",
-   "odehrano": false,
-   "cas": "17:30",
-   "vysledek": "",
+   "odehrano": true,
+   "cas": "",
+   "vysledek": "3:2p",
    "hokejcz_id": null,
    "sestava": null,
    "sestava_cas": null,

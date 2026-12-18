@@ -209,11 +209,11 @@
   },
   "27": {
     "datum": "pátek 18.12.",
-    "cas": "17:30",
+    "cas": null,
     "misto": "České Budějovice, Budvar aréna",
-    "odehrano": false,
+    "odehrano": true,
     "souper": "Mladá Boleslav",
-    "vysledek": null
+    "vysledek": "3:2p"
   },
   "28": {
     "datum": "neděle 20.12.",
