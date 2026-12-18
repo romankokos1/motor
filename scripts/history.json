@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-18",
+    "changes": [
+      "🏒 Pýcha Pavel: +2b (2A) → celkem 6b (0G 6A, 23 zápasů)",
+      "🏒 McCormack Graeme: +1b (1A) → celkem 5b (2G 3A, 12 zápasů)",
+      "🏒 Nedorost Václav: +2b (2A) → celkem 4b (0G 4A, 21 zápasů)",
+      "🏒 Lantoši Róbert: +1b (1A) → celkem 25b (3G 22A, 27 zápasů)",
+      "🏒 Bell Parker: +2b (2G) → celkem 14b (12G 2A, 24 zápasů)",
+      "🏒 Toman Matěj: +1b (1G) → celkem 6b (2G 4A, 27 zápasů)",
+      "▫️ Bez bodu odehráli zápas (13): Beránek Martin, Bulíř Michal, Hejduk Marek, Hoch Štěpán, Kachyňa Ondřej, Koláček Josef, Nordsäter Lucas, Olesen Nick Alexander, Ordoš Jan, Pour Jakub, Vráblík Roman, Zachar Marek, Štencel Jan",
+      "🥅 Klouček Milan: odchytal další zápas — 92.6% úspěšnost, 2.44 průměr (19 zápasů celkem)",
+      "🥅 Strmeň Jan: odchytal další zápas — 91.4% úspěšnost, 3.25 průměr (7 zápasů celkem)",
+      "🎯 Kachyňa Ondřej: dosáhl/a 250. zápasu za Motor!"
+    ],
+    "corrections": []
+  },
+  {
     "date": "2026-12-17",
     "changes": [
       "▫️ Bez bodu odehráli zápas (19): Bell Parker, Beránek Martin, Bulíř Michal, Hoch Štěpán, Kachyňa Ondřej, Koláček Josef, Lantoši Róbert, McCormack Graeme, Nedorost Václav, Nordsäter Lucas, Novák Pavel, Olesen Nick Alexander, Ordoš Jan, Pour Jakub, Pýcha Pavel, Toman Matěj, Vráblík Roman, Zachar Marek, Štencel Jan",
@@ -61,25 +77,5 @@
     "corrections": [
       "📝 Klouček Milan: oprava statistik (+1Zás) — beze změny počtu zápasů"
     ]
-  },
-  {
-    "date": "2026-11-29",
-    "changes": [
-      "🏒 Kundrátek Tomáš: +1b (1A) → celkem 5b (0G 5A, 15 zápasů)",
-      "🏒 McCormack Graeme: +2b (2G) → celkem 4b (2G 2A, 8 zápasů)",
-      "🏒 Nordsäter Lucas: +1b (1A) → celkem 4b (0G 4A, 23 zápasů)",
-      "🏒 Koláček Josef: +2b (1G+1A) → celkem 10b (5G 5A, 15 zápasů)",
-      "🏒 Bulíř Michal: +1b (1A) → celkem 7b (1G 6A, 22 zápasů)",
-      "🆕 Nový hráč v tabulce: Novák Pavel — debut: 1 zápas, 0G 0A, 0b",
-      "▫️ Bez bodu odehráli zápas (14): Bell Parker, Beránek Martin, Hoch Štěpán, Lantoši Róbert, Lev Jakub, Nedorost Václav, Olesen Nick Alexander, Ordoš Jan, Pour Jakub, Pýcha Pavel, Toman Matěj, Vráblík Roman, Zachar Marek, Štencel Jan",
-      "🥅 Klouček Milan: odchytal další zápas — 92.7% úspěšnost, 2.41 průměr (15 zápasů celkem)",
-      "🚫 Klouček Milan: vychytal nulu! (celkem 3 SO)",
-      "🎯 Vráblík Roman: dosáhl/a 650. zápasu za Motor!",
-      "⭐ 24. kolo — nejlepší hráči: Motor: Mccormack Graeme · soupeř: Zbořil Jakub",
-      "🚑 24. kolo — na soupisce chyběli: Ahl Filip, Andersen Ole Einar, Drančák Samuel, Hejduk Marek, Humeník Matyáš, Kachyňa Ondřej, Krastenbergs Renars, Mařík Matyáš, Strmeň Jan, Vála Ondřej",
-      "↩️ Pýcha Pavel: návrat do sestavy po 4 zápasech (24. kolo)",
-      "↩️ Lev Jakub: návrat do sestavy po 5 zápasech (24. kolo)"
-    ],
-    "corrections": []
   }
 ]
