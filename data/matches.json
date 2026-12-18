@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T12:58:42Z",
+  "generated": "2026-12-18T12:40:54Z",
   "teams": {
     "mdo": "Mladší dorost",
     "sdo": "Starší dorost",
@@ -855,7 +855,7 @@
     {
       "team": "sdo",
       "date": "2027-01-22",
-      "time": "15:30",
+      "time": "12:00",
       "home": true,
       "opponent": "HC Škoda Plzeň",
       "location": "České Budějovice, Budvar aréna",
