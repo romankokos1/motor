@@ -1699,6 +1699,42 @@ def save_zapis_state(state: dict) -> None:
     )
 
 
+def _zapis_sedi(zapis: dict, game: dict) -> bool:
+    """Souhlasí datum zápisu ('16.12.2026') s datem zápasu ('středa 16.12.')?
+    Chrání před zápisem jiného zápasu pod starým ID přeloženého utkání."""
+    a = re.search(r"(\d{1,2})\.\s*(\d{1,2})\.", zapis.get("datum") or "")
+    b = re.search(r"(\d{1,2})\.\s*(\d{1,2})\.", game.get("datum") or "")
+    if not a or not b:
+        return True
+    return (int(a.group(1)), int(a.group(2))) == (int(b.group(1)), int(b.group(2)))
+
+
+def _zapis_skenem(game: dict, zapasy: dict, cache: dict) -> dict | None:
+    """Poslední záchrana, když ID zápasu nesedí (přeložený zápas dostal jiné
+    ID, uložený seznam je starý): projde okolní ID zápasů na hokejovyzapis.cz
+    a vezme zápis se stejným datem, kde hraje Motor. Výsledky se v rámci
+    běhu sdílejí (cache), takže sken proběhne jen jednou."""
+    ids = [int(z["hokejcz_id"]) for z in zapasy.values() if str(z.get("hokejcz_id", "")).isdigit()]
+    if not ids:
+        return None
+    pouzita = {str(i) for i in ids}
+    for i in range(max(ids) - 40, max(ids) + 45):
+        sid = str(i)
+        if sid in pouzita:
+            continue
+        if sid not in cache:
+            try:
+                cache[sid] = fetch_zapis(sid)
+            except Exception:
+                cache[sid] = None
+            time.sleep(0.3)
+        z = cache[sid]
+        if z and _zapis_sedi(z, game) and CLUB_NAME in ((z.get("domaci") or "") + " " + (z.get("hoste") or "")):
+            print(f"Zápis {game['kolo']}. kolo: nalezen skenem ID {sid}.")
+            return dict(z)
+    return None
+
+
 def update_zapis_state(state: dict, games: list) -> dict:
     """Stáhne oficiální zápisy ke VŠEM odehraným kolům, která ještě nemáme
     ve aktuální verzi (ZAPIS_VERZE) — tzn. i zpětné doplnění celé dosavadní
@@ -1733,16 +1769,29 @@ def update_zapis_state(state: dict, games: list) -> dict:
             chybi = []
 
     stazeno = 0
+    sken_cache: dict = {}
     for game in chybi[:ZAPIS_MAX_PER_RUN]:
         try:
-            hokejcz_id = find_hokejcz_id(game, hokejcz_matches,
-                                         {str(z.get("hokejcz_id")) for z in zapasy.values()})
-            if not hokejcz_id:
+            pouzita = {str(z.get("hokejcz_id")) for z in zapasy.values()}
+            hokejcz_id = find_hokejcz_id(game, hokejcz_matches, pouzita)
+            zapis = None
+            if hokejcz_id:
+                try:
+                    zapis = fetch_zapis(hokejcz_id)
+                except Exception as exc:
+                    print(f"Zápis {game['kolo']}. kolo: stažení ID {hokejcz_id} selhalo ({exc}).")
+                if zapis and not _zapis_sedi(zapis, game):
+                    print(f"Zápis {game['kolo']}. kolo: ID {hokejcz_id} je jiný zápas "
+                          f"({zapis.get('datum')}, {zapis.get('domaci')} – {zapis.get('hoste')}).")
+                    zapis = None
+                elif not zapis:
+                    print(f"Zápis {game['kolo']}. kolo: ID {hokejcz_id} zatím nemá kompletní zápis.")
+            else:
                 print(f"Zápis: nepodařilo se dohledat hokejczId pro {game['kolo']}. kolo.")
-                continue
-            zapis = fetch_zapis(hokejcz_id)
             if not zapis:
-                print(f"Zápis pro {game['kolo']}. kolo zatím není kompletní, zkusím příště.")
+                zapis = _zapis_skenem(game, zapasy, sken_cache)
+            if not zapis:
+                print(f"Zápis pro {game['kolo']}. kolo zatím není k dispozici, zkusím příště.")
                 continue
             zapis["kolo"] = game["kolo"]
             if zapis.get("najezdy_raw"):
@@ -1750,6 +1799,7 @@ def update_zapis_state(state: dict, games: list) -> dict:
                 print(f"Nájezdy {game['kolo']}. kolo (A|B|BA|BB|A:B): {zapis['najezdy_raw']}")
             zapasy[game["kolo"]] = zapis
             stazeno += 1
+            print(f"Zápis {game['kolo']}. kola stažen (ID {zapis.get('hokejcz_id')}).")
             time.sleep(0.5)
         except Exception as exc:  # jeden vadný zápis nesmí zastavit ostatní
             print(f"Varování: zápis {game['kolo']}. kola se nepodařilo zpracovat ({exc}).")
