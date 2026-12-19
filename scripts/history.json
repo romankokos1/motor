@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-19",
+    "changes": [
+      "🔁 27. kolo — zápis opraven: třetiny a střely"
+    ],
+    "corrections": []
+  },
+  {
     "date": "2026-12-18",
     "changes": [
       "🏒 Pýcha Pavel: +2b (2A) → celkem 6b (0G 6A, 23 zápasů)",
@@ -76,12 +83,5 @@
       "🚑 25. kolo — na soupisce chyběli: Ahl Filip, Andersen Ole Einar, Drančák Samuel, Hejduk Marek, Humeník Matyáš, Kachyňa Ondřej, Krastenbergs Renars, Lev Jakub, Mařík Matyáš, Strmeň Jan, Vála Ondřej"
     ],
     "corrections": []
-  },
-  {
-    "date": "2026-12-03",
-    "changes": [],
-    "corrections": [
-      "📝 Klouček Milan: oprava statistik (+1Zás) — beze změny počtu zápasů"
-    ]
   }
 ]
