@@ -217,11 +217,11 @@
   },
   "28": {
     "datum": "neděle 20.12.",
-    "cas": "16:00",
+    "cas": null,
     "misto": "Hradec Králové, ČPP ARÉNA",
-    "odehrano": false,
+    "odehrano": true,
     "souper": "Hradec Králové",
-    "vysledek": null
+    "vysledek": "3:4"
   },
   "29": {
     "datum": "úterý 22.12.",
