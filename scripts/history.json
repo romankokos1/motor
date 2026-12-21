@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-21",
+    "changes": [
+      "🔁 28. kolo — zápis opraven: třetiny a střely"
+    ],
+    "corrections": []
+  },
+  {
     "date": "2026-12-20",
     "changes": [
       "🔁 27. kolo — zápis opraven: třetiny a střely",
@@ -71,19 +78,5 @@
     "corrections": [
       "📝 Klouček Milan: oprava statistik (-1Zás) — beze změny počtu zápasů"
     ]
-  },
-  {
-    "date": "2026-12-06",
-    "changes": [
-      "🏒 Štencel Jan: +1b (1A) → celkem 20b (5G 15A, 25 zápasů)",
-      "🏒 Olesen Nick Alexander: +1b (1A) → celkem 22b (13G 9A, 24 zápasů)",
-      "🏒 Bell Parker: +1b (1G) → celkem 12b (10G 2A, 22 zápasů)",
-      "▫️ Bez bodu odehráli zápas (16): Beránek Martin, Bulíř Michal, Hoch Štěpán, Koláček Josef, Kundrátek Tomáš, Lantoši Róbert, McCormack Graeme, Nedorost Václav, Nordsäter Lucas, Novák Pavel, Ordoš Jan, Pour Jakub, Pýcha Pavel, Toman Matěj, Vráblík Roman, Zachar Marek",
-      "🥅 Klouček Milan: odchytal další zápas — 93.0% úspěšnost, 2.30 průměr (17 zápasů celkem)",
-      "🎯 Bulíř Michal: dosáhl/a 700. zápasu v Extralize!",
-      "⭐ 26. kolo — nejlepší hráči: Motor: Bell Parker · soupeř: Nestrašil Andrej",
-      "🚑 26. kolo — na soupisce chyběli: Ahl Filip, Andersen Ole Einar, Drančák Samuel, Hejduk Marek, Humeník Matyáš, Kachyňa Ondřej, Krastenbergs Renars, Lev Jakub, Mařík Matyáš, Strmeň Jan, Vála Ondřej"
-    ],
-    "corrections": []
   }
 ]
