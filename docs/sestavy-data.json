@@ -1,5 +1,5 @@
 {
- "aktualizovano": "22.12.2026 13:46",
+ "aktualizovano": "22.12.2026 14:57",
  "zapasy": [
   {
    "kolo": 1,
@@ -17216,7 +17216,16 @@
       "duvod": "sekání"
      }
     ],
-    "nejlepsi": {},
+    "nejlepsi": {
+     "A": {
+      "tym": "Bílí Tygři Liberec",
+      "hrac": "Rychlovský Jakub"
+     },
+     "B": {
+      "tym": "BANES Motor České Budějovice",
+      "hrac": "Hoch Štěpán"
+     }
+    },
     "bez_brankare": {
      "A": [
       [
