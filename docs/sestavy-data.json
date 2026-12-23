@@ -1,5 +1,5 @@
 {
- "aktualizovano": "22.12.2026 14:57",
+ "aktualizovano": "23.12.2026 13:25",
  "zapasy": [
   {
    "kolo": 1,
@@ -18462,10 +18462,10 @@
       ],
       "na_ledu_proti": [
        "Bell Parker",
-       "Hoch Štěpán",
        "Vráblík Roman",
        "Štencel Jan",
-       "Ordoš Jan"
+       "Ordoš Jan",
+       "Pýcha Pavel"
       ]
      },
      {
@@ -18474,7 +18474,8 @@
       "tym": "BANES Motor České Budějovice",
       "strelec": "Olesen Nick Alexander",
       "asistence": [
-       "Štencel Jan"
+       "Štencel Jan",
+       "Lantoši Róbert"
       ],
       "situace": "5/5",
       "na_ledu_za": [
@@ -18498,22 +18499,23 @@
       "tym": "Mountfield HK, a.s.",
       "strelec": "Mudrák Dávid",
       "asistence": [
-       "Kousal Robert"
+       "Kousal Robert",
+       "Zdráhal Patrik"
       ],
       "situace": "5/5",
       "na_ledu_za": [
        "Mudrák Dávid",
        "Kousal Robert",
        "Pilař Radek",
-       "Hamara Tomáš",
-       "Zdráhal Patrik"
+       "Zdráhal Patrik",
+       "Vukojevic Michael Gabriel"
       ],
       "na_ledu_proti": [
        "Mccormack Graeme",
-       "Pour Jakub",
        "Toman Matěj",
-       "Nedorost Václav",
-       "Bulíř Michal"
+       "Hejduk Marek",
+       "Beránek Martin",
+       "Kachyňa Ondřej"
       ]
      },
      {
@@ -18535,10 +18537,10 @@
       ],
       "na_ledu_proti": [
        "Hejduk Marek",
-       "Pýcha Pavel",
        "Beránek Martin",
        "Nedorost Václav",
-       "Toman Matěj"
+       "Toman Matěj",
+       "Koláček Josef"
       ]
      },
      {
@@ -18748,13 +18750,671 @@
    "datum": "úterý 22.12.",
    "domaci": "České Budějovice",
    "hoste": "Olomouc",
-   "odehrano": false,
-   "cas": "17:30",
-   "vysledek": "",
-   "hokejcz_id": null,
-   "sestava": null,
+   "odehrano": true,
+   "cas": "",
+   "vysledek": "4:2",
+   "hokejcz_id": "2928454",
+   "sestava": {
+    "A": {
+     "nazev": "BANES Motor České Budějovice",
+     "hraci": [
+      {
+       "c": "2",
+       "jmeno": "STRMEŇ Jan",
+       "post": "GK",
+       "hral": true
+      },
+      {
+       "c": "21",
+       "jmeno": "MAŘÍK Matyáš",
+       "post": "GK",
+       "hral": false
+      },
+      {
+       "c": "7",
+       "jmeno": "ŠTENCEL Jan",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "69",
+       "jmeno": "VRÁBLÍK Roman",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "98",
+       "jmeno": "KACHYŇA Ondřej",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "72",
+       "jmeno": "MCCORMACK Graeme",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "12",
+       "jmeno": "PÝCHA Pavel",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "13",
+       "jmeno": "NEDOROST Václav",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "29",
+       "jmeno": "PEKAŘ Jakub",
+       "post": "D",
+       "hral": false
+      },
+      {
+       "c": "22",
+       "jmeno": "KOLÁČEK Josef",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "92",
+       "jmeno": "BELL Parker",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "45",
+       "jmeno": "ORDOŠ Jan",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "95",
+       "jmeno": "OLESEN Nick Alexander",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "42",
+       "jmeno": "HOCH Štěpán",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "16",
+       "jmeno": "LANTOŠI Róbert",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "64",
+       "jmeno": "POUR Jakub",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "88",
+       "jmeno": "BULÍŘ Michal",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "26",
+       "jmeno": "ZACHAR Marek",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "56",
+       "jmeno": "BERÁNEK Martin",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "20",
+       "jmeno": "TOMAN Matěj",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "37",
+       "jmeno": "HEJDUK Marek",
+       "post": "F",
+       "hral": true
+      }
+     ],
+     "brankari": [
+      {
+       "c": "2",
+       "od": "00:00"
+      }
+     ],
+     "lavicka": [
+      {
+       "jmeno": "Róbert Petrovický",
+       "funkce": "Hlavní trenér"
+      },
+      {
+       "jmeno": "David Vrbata",
+       "funkce": "Asistent trenéra"
+      },
+      {
+       "jmeno": "Valdemar Jiruš",
+       "funkce": "Asistent trenéra"
+      },
+      {
+       "jmeno": "Pavel Bláha",
+       "funkce": "Vedoucí týmu"
+      },
+      {
+       "jmeno": "Pavel Vlašic",
+       "funkce": "Kustod"
+      },
+      {
+       "jmeno": "Jiří Rotbauer",
+       "funkce": "Kustod"
+      },
+      {
+       "jmeno": "Stanislav Hrubec",
+       "funkce": "Trenér brankářů"
+      },
+      {
+       "jmeno": "Zdeněk Vodička",
+       "funkce": "Lékař"
+      }
+     ]
+    },
+    "B": {
+     "nazev": "HC Olomouc",
+     "hraci": [
+      {
+       "c": "29",
+       "jmeno": "CICHOŇ Oldřich",
+       "post": "GK",
+       "hral": true
+      },
+      {
+       "c": "1",
+       "jmeno": "MACHOVSKÝ Matěj",
+       "post": "GK",
+       "hral": false
+      },
+      {
+       "c": "17",
+       "jmeno": "FREIBERGS Ralfs",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "48",
+       "jmeno": "ČERNÝ Tomáš",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "61",
+       "jmeno": "COSGROVE Trevor",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "77",
+       "jmeno": "HRÁDEK Michal",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "23",
+       "jmeno": "ONDRUŠEK Jiří",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "44",
+       "jmeno": "GEWIESE Petr",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "14",
+       "jmeno": "ŘEZNÍČEK Dalibor",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "62",
+       "jmeno": "PLÁŠEK Karel",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "18",
+       "jmeno": "BERGLUND Carl Gunnar",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "88",
+       "jmeno": "NAVRÁTIL Jakub",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "25",
+       "jmeno": "KOS Jakub",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "86",
+       "jmeno": "ŠTOHANZL Martin",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "32",
+       "jmeno": "ORSAVA Jakub",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "34",
+       "jmeno": "VITOUCH Michal",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "21",
+       "jmeno": "VITOUCH David",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "81",
+       "jmeno": "MATÝS Ondřej",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "24",
+       "jmeno": "ANDĚL Lukáš",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "47",
+       "jmeno": "MACUH Rok",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "65",
+       "jmeno": "TOMEČEK Michal",
+       "post": "F",
+       "hral": true
+      }
+     ],
+     "brankari": [
+      {
+       "c": "29",
+       "od": "00:00"
+      }
+     ],
+     "lavicka": [
+      {
+       "jmeno": "Petr Fiala",
+       "funkce": "Hlavní trenér"
+      },
+      {
+       "jmeno": "Petr Svoboda",
+       "funkce": "Asistent trenéra"
+      },
+      {
+       "jmeno": "Petr Přecechtěl",
+       "funkce": "Kustod"
+      },
+      {
+       "jmeno": "Marek Čech",
+       "funkce": "Fyzioterapeut"
+      },
+      {
+       "jmeno": "Lukáš Majer",
+       "funkce": "Asistent trenéra"
+      },
+      {
+       "jmeno": "Tomáš Kalman",
+       "funkce": "Masér"
+      },
+      {
+       "jmeno": "Josef Podlaha",
+       "funkce": "Vedoucí týmu"
+      }
+     ]
+    }
+   },
    "sestava_cas": null,
-   "zapis": null
+   "zapis": {
+    "goly": [
+     {
+      "cas": "30:37",
+      "vteriny": 1837,
+      "tym": "BANES Motor České Budějovice",
+      "strelec": "Lantoši Róbert",
+      "asistence": [
+       "Štencel Jan",
+       "Bell Parker"
+      ],
+      "situace": "5/4",
+      "na_ledu_za": [
+       "Lantoši Róbert",
+       "Štencel Jan",
+       "Bell Parker",
+       "Hoch Štěpán",
+       "Olesen Nick Alexander"
+      ],
+      "na_ledu_proti": [
+       "Berglund Carl Gunnar",
+       "Vitouch Michal",
+       "Ondrušek Jiří",
+       "Gewiese Petr"
+      ]
+     },
+     {
+      "cas": "32:28",
+      "vteriny": 1948,
+      "tym": "HC Olomouc",
+      "strelec": "Plášek Karel",
+      "asistence": [
+       "Cosgrove Trevor",
+       "Berglund Carl Gunnar"
+      ],
+      "situace": "5/5",
+      "na_ledu_za": [
+       "Plášek Karel",
+       "Cosgrove Trevor",
+       "Berglund Carl Gunnar",
+       "Navrátil Jakub",
+       "Hrádek Michal"
+      ],
+      "na_ledu_proti": [
+       "Kachyňa Ondřej",
+       "Pour Jakub",
+       "Ordoš Jan",
+       "Hoch Štěpán",
+       "Mccormack Graeme"
+      ]
+     },
+     {
+      "cas": "37:19",
+      "vteriny": 2239,
+      "tym": "HC Olomouc",
+      "strelec": "Macuh Rok",
+      "asistence": [
+       "Matýs Ondřej",
+       "Freibergs Ralfs"
+      ],
+      "situace": "5/4",
+      "na_ledu_za": [
+       "Matýs Ondřej",
+       "Freibergs Ralfs",
+       "Vitouch Michal",
+       "Macuh Rok",
+       "Štohanzl Martin"
+      ],
+      "na_ledu_proti": [
+       "Mccormack Graeme",
+       "Štencel Jan",
+       "Zachar Marek",
+       "Hoch Štěpán"
+      ]
+     },
+     {
+      "cas": "48:08",
+      "vteriny": 2888,
+      "tym": "BANES Motor České Budějovice",
+      "strelec": "Štencel Jan",
+      "asistence": [
+       "Lantoši Róbert",
+       "Bell Parker"
+      ],
+      "situace": "4/3",
+      "na_ledu_za": [
+       "Štencel Jan",
+       "Lantoši Róbert",
+       "Bell Parker",
+       "Olesen Nick Alexander"
+      ],
+      "na_ledu_proti": [
+       "Ondrušek Jiří",
+       "Štohanzl Martin",
+       "Gewiese Petr"
+      ]
+     },
+     {
+      "cas": "49:50",
+      "vteriny": 2990,
+      "tym": "BANES Motor České Budějovice",
+      "strelec": "Lantoši Róbert",
+      "asistence": [
+       "Mccormack Graeme",
+       "Štencel Jan"
+      ],
+      "situace": "5/3",
+      "na_ledu_za": [
+       "Lantoši Róbert",
+       "Mccormack Graeme",
+       "Štencel Jan",
+       "Olesen Nick Alexander",
+       "Bell Parker"
+      ],
+      "na_ledu_proti": [
+       "Freibergs Ralfs",
+       "Štohanzl Martin",
+       "Hrádek Michal"
+      ]
+     },
+     {
+      "cas": "57:26",
+      "vteriny": 3446,
+      "tym": "BANES Motor České Budějovice",
+      "strelec": "Nedorost Václav",
+      "asistence": [
+       "Bulíř Michal",
+       "Mccormack Graeme"
+      ],
+      "situace": "5/4",
+      "na_ledu_za": [
+       "Nedorost Václav",
+       "Bulíř Michal",
+       "Mccormack Graeme",
+       "Koláček Josef",
+       "Ordoš Jan"
+      ],
+      "na_ledu_proti": [
+       "Štohanzl Martin",
+       "Hrádek Michal",
+       "Orsava Jakub",
+       "Ondrušek Jiří"
+      ]
+     }
+    ],
+    "tresty": [
+     {
+      "cas": "06:34",
+      "vteriny": 394,
+      "tym": "BANES Motor České Budějovice",
+      "hrac": "Hoch Štěpán",
+      "min": "2",
+      "od": "06:34",
+      "do": "08:34",
+      "duvod": "podrážení"
+     },
+     {
+      "cas": "18:00",
+      "vteriny": 1080,
+      "tym": "BANES Motor České Budějovice",
+      "hrac": "Hoch Štěpán",
+      "min": "2",
+      "od": "18:00",
+      "do": "20:00",
+      "duvod": "napadení"
+     },
+     {
+      "cas": "30:06",
+      "vteriny": 1806,
+      "tym": "HC Olomouc",
+      "hrac": "Hrádek Michal",
+      "min": "2",
+      "od": "30:06",
+      "do": "30:37",
+      "duvod": "sekání"
+     },
+     {
+      "cas": "36:25",
+      "vteriny": 2185,
+      "tym": "BANES Motor České Budějovice",
+      "hrac": "Vráblík Roman",
+      "min": "2",
+      "od": "36:25",
+      "do": "37:19",
+      "duvod": "vysoká hůl"
+     },
+     {
+      "cas": "38:04",
+      "vteriny": 2284,
+      "tym": "HC Olomouc",
+      "hrac": "Navrátil Jakub",
+      "min": "2",
+      "od": "38:04",
+      "do": "40:04",
+      "duvod": "nedovolené bránění"
+     },
+     {
+      "cas": "46:20",
+      "vteriny": 2780,
+      "tym": "BANES Motor České Budějovice",
+      "hrac": "Beránek Martin",
+      "min": "2",
+      "od": "46:20",
+      "do": "48:20",
+      "duvod": "sekání"
+     },
+     {
+      "cas": "47:17",
+      "vteriny": 2837,
+      "tym": "HC Olomouc",
+      "hrac": "Vitouch Michal",
+      "min": "2",
+      "od": "47:17",
+      "do": "48:08",
+      "duvod": "hákování"
+     },
+     {
+      "cas": "47:53",
+      "vteriny": 2873,
+      "tym": "HC Olomouc",
+      "hrac": "lavička (HL)",
+      "min": "2",
+      "od": "47:53",
+      "do": "49:50",
+      "duvod": "příliš mnoho hráčů"
+     },
+     {
+      "cas": "48:52",
+      "vteriny": 2932,
+      "tym": "HC Olomouc",
+      "hrac": "Černý Tomáš",
+      "min": "2",
+      "od": "48:52",
+      "do": "50:52",
+      "duvod": "držení"
+     },
+     {
+      "cas": "56:15",
+      "vteriny": 3375,
+      "tym": "HC Olomouc",
+      "hrac": "Navrátil Jakub",
+      "min": "2",
+      "od": "56:15",
+      "do": "57:26",
+      "duvod": "sekání"
+     }
+    ],
+    "nejlepsi": {
+     "A": {
+      "tym": "BANES Motor České Budějovice",
+      "hrac": "Lantoši Róbert"
+     },
+     "B": {
+      "tym": "HC Olomouc",
+      "hrac": "Plášek Karel"
+     }
+    },
+    "bez_brankare": {
+     "A": [
+      [
+       3600,
+       null
+      ]
+     ],
+     "B": [
+      [
+       3533,
+       null
+      ]
+     ]
+    },
+    "datum": "22.12.2026",
+    "rozhodci": {
+     "hlavni": [
+      "Josef Barek",
+      "Jan Jaroš"
+     ],
+     "carovi": [
+      "Michal Zíka",
+      "František Štěpánek"
+     ]
+    },
+    "divaci": "6317",
+    "tretiny": [
+     {
+      "tretina": "1",
+      "goly": [
+       0,
+       0
+      ],
+      "strely": [
+       10,
+       8
+      ]
+     },
+     {
+      "tretina": "2",
+      "goly": [
+       1,
+       2
+      ],
+      "strely": [
+       9,
+       10
+      ]
+     },
+     {
+      "tretina": "3",
+      "goly": [
+       3,
+       0
+      ],
+      "strely": [
+       12,
+       12
+      ]
+     }
+    ],
+    "najezdy": []
+   }
   },
   {
    "kolo": 30,

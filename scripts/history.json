@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-23",
+    "changes": [
+      "🏒 Štencel Jan: +3b (1G+2A) → celkem 25b (6G 19A, 29 zápasů)",
+      "🏒 McCormack Graeme: +2b (2A) → celkem 8b (3G 5A, 14 zápasů)",
+      "🏒 Nedorost Václav: +1b (1G) → celkem 6b (1G 5A, 23 zápasů)",
+      "🏒 Lantoši Róbert: +3b (2G+1A) → celkem 28b (5G 23A, 29 zápasů)",
+      "🏒 Bell Parker: +2b (2A) → celkem 17b (13G 4A, 26 zápasů)",
+      "🏒 Bulíř Michal: +1b (1A) → celkem 8b (1G 7A, 28 zápasů)",
+      "▫️ Bez bodu odehráli zápas (12): Beránek Martin, Hejduk Marek, Hoch Štěpán, Kachyňa Ondřej, Koláček Josef, Olesen Nick Alexander, Ordoš Jan, Pour Jakub, Pýcha Pavel, Toman Matěj, Vráblík Roman, Zachar Marek",
+      "🥅 Strmeň Jan: odchytal další zápas — 92.0% úspěšnost, 3.01 průměr (9 zápasů celkem)",
+      "🎯 Koláček Josef: dosáhl/a 200. zápasu v Extralize!",
+      "🎯 Toman Matěj: dosáhl/a 300. zápasu za Motor!",
+      "🎯 Strmeň Jan: dosáhl/a 150. zápasu v Extralize!",
+      "⭐ 29. kolo — nejlepší hráči: Motor: Lantoši Róbert · soupeř: Plášek Karel",
+      "🚑 29. kolo — na soupisce chyběli: Ahl Filip, Andersen Ole Einar, Drančák Samuel, Humeník Matyáš, Klouček Milan, Krastenbergs Renars, Kundrátek Tomáš, Lev Jakub, Mařík Matyáš, Nordsäter Lucas, Novák Pavel, Vála Ondřej",
+      "🔁 28. kolo — zápis opraven: góly"
+    ],
+    "corrections": []
+  },
+  {
     "date": "2026-12-22",
     "changes": [
       "🔁 23. kolo — zápis opraven: nejlepší hráči",
@@ -70,12 +90,5 @@
       "🥅 Strmeň Jan: odchytal další zápas — 91.3% úspěšnost, 3.32 průměr (6 zápasů celkem)"
     ],
     "corrections": []
-  },
-  {
-    "date": "2026-12-11",
-    "changes": [],
-    "corrections": [
-      "📝 Klouček Milan: oprava statistik (+1Zás) — beze změny počtu zápasů"
-    ]
   }
 ]

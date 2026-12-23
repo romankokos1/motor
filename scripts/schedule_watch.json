@@ -225,11 +225,11 @@
   },
   "29": {
     "datum": "úterý 22.12.",
-    "cas": "17:30",
+    "cas": null,
     "misto": "České Budějovice, Budvar aréna",
-    "odehrano": false,
+    "odehrano": true,
     "souper": "Olomouc",
-    "vysledek": null
+    "vysledek": "4:2"
   },
   "30": {
     "datum": "sobota 26.12.",
