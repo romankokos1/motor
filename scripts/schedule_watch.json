@@ -233,11 +233,11 @@
   },
   "30": {
     "datum": "sobota 26.12.",
-    "cas": "16:00",
+    "cas": null,
     "misto": "Karlovy Vary, Mattoni Arena",
-    "odehrano": false,
+    "odehrano": true,
     "souper": "Karlovy Vary",
-    "vysledek": null
+    "vysledek": "4:2"
   },
   "31": {
     "datum": "pondělí 28.12.",

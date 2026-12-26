@@ -1,5 +1,5 @@
 {
- "aktualizovano": "26.12.2026 13:58",
+ "aktualizovano": "26.12.2026 18:42",
  "zapasy": [
   {
    "kolo": 1,
@@ -19421,13 +19421,659 @@
    "datum": "sobota 26.12.",
    "domaci": "Karlovy Vary",
    "hoste": "České Budějovice",
-   "odehrano": false,
-   "cas": "16:00",
-   "vysledek": "",
-   "hokejcz_id": null,
-   "sestava": null,
+   "odehrano": true,
+   "cas": "",
+   "vysledek": "4:2",
+   "hokejcz_id": "2928462",
+   "sestava": {
+    "A": {
+     "nazev": "BYD Energie Karlovy Vary",
+     "hraci": [
+      {
+       "c": "0",
+       "jmeno": "FRODL Dominik",
+       "post": "GK",
+       "hral": true
+      },
+      {
+       "c": "31",
+       "jmeno": "KRÁL Daniel",
+       "post": "GK",
+       "hral": false
+      },
+      {
+       "c": "9",
+       "jmeno": "BRICKLEY Daniel",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "4",
+       "jmeno": "SCHMIEMANN Quinn Emanuel",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "27",
+       "jmeno": "WINBERG Tobias",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "55",
+       "jmeno": "MAMČICS Roberts",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "24",
+       "jmeno": "MYŠÁK Josef",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "6",
+       "jmeno": "KOČÍ Matteo",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "28",
+       "jmeno": "DYK Kryštof",
+       "post": "D",
+       "hral": false
+      },
+      {
+       "c": "29",
+       "jmeno": "ŠŤASTNÝ David",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "21",
+       "jmeno": "ČERNOCH Jiří",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "8",
+       "jmeno": "BERÁNEK Ondřej",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "86",
+       "jmeno": "BAMBULA Jan",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "18",
+       "jmeno": "JONES Nicholas",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "10",
+       "jmeno": "EGLE Haralds",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "11",
+       "jmeno": "SAPOUŠEK Robin",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "15",
+       "jmeno": "MINÁRIK Jakub",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "89",
+       "jmeno": "SKRASTINS Kristaps",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "17",
+       "jmeno": "REDLICH Tomáš",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "23",
+       "jmeno": "JISKRA Vít",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "19",
+       "jmeno": "KOFFER Filip",
+       "post": "F",
+       "hral": true
+      }
+     ],
+     "brankari": [
+      {
+       "c": "0",
+       "od": "00:00"
+      }
+     ],
+     "lavicka": [
+      {
+       "jmeno": "Pavel Patera",
+       "funkce": "Hlavní trenér"
+      },
+      {
+       "jmeno": "Miloslav Hořava",
+       "funkce": "Asistent trenéra"
+      },
+      {
+       "jmeno": "Tomáš Polák",
+       "funkce": "Kustod"
+      },
+      {
+       "jmeno": "Petr Benda",
+       "funkce": "Fyzioterapeut"
+      },
+      {
+       "jmeno": "Lukáš Mensator",
+       "funkce": "Vedoucí týmu"
+      },
+      {
+       "jmeno": "Marek Halamka",
+       "funkce": "Kondiční trenér"
+      },
+      {
+       "jmeno": "Tomáš Lengö",
+       "funkce": "Masér"
+      },
+      {
+       "jmeno": "Michal Vinš",
+       "funkce": "Lékař"
+      }
+     ]
+    },
+    "B": {
+     "nazev": "BANES Motor České Budějovice",
+     "hraci": [
+      {
+       "c": "2",
+       "jmeno": "STRMEŇ Jan",
+       "post": "GK",
+       "hral": true
+      },
+      {
+       "c": "21",
+       "jmeno": "MAŘÍK Matyáš",
+       "post": "GK",
+       "hral": false
+      },
+      {
+       "c": "7",
+       "jmeno": "ŠTENCEL Jan",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "69",
+       "jmeno": "VRÁBLÍK Roman",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "13",
+       "jmeno": "NEDOROST Václav",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "12",
+       "jmeno": "PÝCHA Pavel",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "98",
+       "jmeno": "KACHYŇA Ondřej",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "72",
+       "jmeno": "MCCORMACK Graeme",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "19",
+       "jmeno": "CÍCHA Matyáš",
+       "post": "D",
+       "hral": false
+      },
+      {
+       "c": "22",
+       "jmeno": "KOLÁČEK Josef",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "92",
+       "jmeno": "BELL Parker",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "45",
+       "jmeno": "ORDOŠ Jan",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "95",
+       "jmeno": "OLESEN Nick Alexander",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "42",
+       "jmeno": "HOCH Štěpán",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "16",
+       "jmeno": "LANTOŠI Róbert",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "64",
+       "jmeno": "POUR Jakub",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "10",
+       "jmeno": "CHLUBNA Tomáš",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "26",
+       "jmeno": "ZACHAR Marek",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "56",
+       "jmeno": "BERÁNEK Martin",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "20",
+       "jmeno": "TOMAN Matěj",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "37",
+       "jmeno": "HEJDUK Marek",
+       "post": "F",
+       "hral": true
+      }
+     ],
+     "brankari": [
+      {
+       "c": "2",
+       "od": "00:00"
+      }
+     ],
+     "lavicka": [
+      {
+       "jmeno": "Róbert Petrovický",
+       "funkce": "Hlavní trenér"
+      },
+      {
+       "jmeno": "David Vrbata",
+       "funkce": "Asistent trenéra"
+      },
+      {
+       "jmeno": "Valdemar Jiruš",
+       "funkce": "Asistent trenéra"
+      },
+      {
+       "jmeno": "Pavel Bláha",
+       "funkce": "Vedoucí týmu"
+      },
+      {
+       "jmeno": "Pavel Vlašic",
+       "funkce": "Kustod"
+      },
+      {
+       "jmeno": "Jiří Rotbauer",
+       "funkce": "Kustod"
+      },
+      {
+       "jmeno": "Stanislav Hrubec",
+       "funkce": "Trenér brankářů"
+      },
+      {
+       "jmeno": "Vendula Scheichlová",
+       "funkce": "Fyzioterapeut"
+      }
+     ]
+    }
+   },
    "sestava_cas": null,
-   "zapis": null
+   "zapis": {
+    "goly": [
+     {
+      "cas": "02:45",
+      "vteriny": 165,
+      "tym": "BANES Motor České Budějovice",
+      "strelec": "Olesen Nick Alexander",
+      "asistence": [],
+      "situace": "5/4",
+      "na_ledu_za": [
+       "Bell Parker",
+       "Štencel Jan",
+       "Olesen Nick Alexander",
+       "Hoch Štěpán",
+       "Lantoši Róbert"
+      ],
+      "na_ledu_proti": [
+       "Bambula Jan",
+       "Winberg Tobias",
+       "Jiskra Vít",
+       "Mamčics Roberts"
+      ]
+     },
+     {
+      "cas": "18:04",
+      "vteriny": 1084,
+      "tym": "BYD Energie Karlovy Vary",
+      "strelec": "Myšák Josef",
+      "asistence": [
+       "Kočí Matteo",
+       "Sapoušek Robin"
+      ],
+      "situace": "5/5",
+      "na_ledu_za": [
+       "Myšák Josef",
+       "Kočí Matteo",
+       "Minárik Jakub",
+       "Sapoušek Robin",
+       "Skrastins Kristaps"
+      ],
+      "na_ledu_proti": [
+       "Hoch Štěpán",
+       "Kachyňa Ondřej",
+       "Olesen Nick Alexander",
+       "Vráblík Roman",
+       "Lantoši Róbert"
+      ]
+     },
+     {
+      "cas": "25:36",
+      "vteriny": 1536,
+      "tym": "BYD Energie Karlovy Vary",
+      "strelec": "Minárik Jakub",
+      "asistence": [],
+      "situace": "4/5",
+      "na_ledu_za": [
+       "Minárik Jakub",
+       "Brickley Daniel",
+       "Schmiemann Quinn Emanuel",
+       "Redlich Tomáš"
+      ],
+      "na_ledu_proti": [
+       "Olesen Nick Alexander",
+       "Bell Parker",
+       "Ordoš Jan",
+       "Štencel Jan",
+       "Lantoši Róbert"
+      ]
+     },
+     {
+      "cas": "33:53",
+      "vteriny": 2033,
+      "tym": "BYD Energie Karlovy Vary",
+      "strelec": "Šťastný David",
+      "asistence": [
+       "Černoch Jiří",
+       "Beránek Ondřej"
+      ],
+      "situace": "5/5",
+      "na_ledu_za": [
+       "Šťastný David",
+       "Černoch Jiří",
+       "Beránek Ondřej",
+       "Myšák Josef",
+       "Brickley Daniel"
+      ],
+      "na_ledu_proti": [
+       "Štencel Jan",
+       "Toman Matěj",
+       "Hejduk Marek",
+       "Vráblík Roman",
+       "Chlubna Tomáš"
+      ]
+     },
+     {
+      "cas": "45:08",
+      "vteriny": 2708,
+      "tym": "BANES Motor České Budějovice",
+      "strelec": "Lantoši Róbert",
+      "asistence": [
+       "Toman Matěj",
+       "Olesen Nick Alexander"
+      ],
+      "situace": "5/5",
+      "na_ledu_za": [
+       "Olesen Nick Alexander",
+       "Vráblík Roman",
+       "Toman Matěj",
+       "Štencel Jan",
+       "Lantoši Róbert"
+      ],
+      "na_ledu_proti": [
+       "Minárik Jakub",
+       "Myšák Josef",
+       "Skrastins Kristaps",
+       "Sapoušek Robin",
+       "Kočí Matteo"
+      ]
+     },
+     {
+      "cas": "51:40",
+      "vteriny": 3100,
+      "tym": "BYD Energie Karlovy Vary",
+      "strelec": "Kočí Matteo",
+      "asistence": [
+       "Černoch Jiří",
+       "Šťastný David"
+      ],
+      "situace": "5/5",
+      "na_ledu_za": [
+       "Kočí Matteo",
+       "Šťastný David",
+       "Černoch Jiří",
+       "Myšák Josef",
+       "Beránek Ondřej"
+      ],
+      "na_ledu_proti": [
+       "Ordoš Jan",
+       "Vráblík Roman",
+       "Bell Parker",
+       "Štencel Jan",
+       "Beránek Martin"
+      ]
+     }
+    ],
+    "tresty": [
+     {
+      "cas": "02:06",
+      "vteriny": 126,
+      "tym": "BYD Energie Karlovy Vary",
+      "hrac": "Myšák Josef",
+      "min": "2",
+      "od": "02:06",
+      "do": "02:45",
+      "duvod": "držení"
+     },
+     {
+      "cas": "04:21",
+      "vteriny": 261,
+      "tym": "BANES Motor České Budějovice",
+      "hrac": "lavička (HL)",
+      "min": "2",
+      "od": "04:21",
+      "do": "06:21",
+      "duvod": "příliš mnoho hráčů"
+     },
+     {
+      "cas": "22:49",
+      "vteriny": 1369,
+      "tym": "BANES Motor České Budějovice",
+      "hrac": "Strmeň Jan",
+      "min": "2",
+      "od": "22:49",
+      "do": "24:49",
+      "duvod": "podrážení"
+     },
+     {
+      "cas": "24:51",
+      "vteriny": 1491,
+      "tym": "BYD Energie Karlovy Vary",
+      "hrac": "Černoch Jiří",
+      "min": "2",
+      "od": "24:51",
+      "do": "26:51",
+      "duvod": "hrubost"
+     },
+     {
+      "cas": "39:19",
+      "vteriny": 2359,
+      "tym": "BYD Energie Karlovy Vary",
+      "hrac": "Bambula Jan",
+      "min": "2",
+      "od": "39:19",
+      "do": "41:19",
+      "duvod": "hrubost"
+     },
+     {
+      "cas": "39:19",
+      "vteriny": 2359,
+      "tym": "BANES Motor České Budějovice",
+      "hrac": "Štencel Jan",
+      "min": "2",
+      "od": "39:19",
+      "do": "41:19",
+      "duvod": "hrubost"
+     },
+     {
+      "cas": "41:19",
+      "vteriny": 2479,
+      "tym": "BANES Motor České Budějovice",
+      "hrac": "Štencel Jan",
+      "min": "2",
+      "od": "41:19",
+      "do": "43:19",
+      "duvod": "hrubost"
+     },
+     {
+      "cas": "59:04",
+      "vteriny": 3544,
+      "tym": "BANES Motor České Budějovice",
+      "hrac": "Olesen Nick Alexander",
+      "min": "2",
+      "od": "59:04",
+      "do": "60:00",
+      "duvod": "hákování"
+     }
+    ],
+    "nejlepsi": {
+     "A": {
+      "tym": "BYD Energie Karlovy Vary",
+      "hrac": "Šťastný David"
+     },
+     "B": {
+      "tym": "BANES Motor České Budějovice",
+      "hrac": "Lantoši Róbert"
+     }
+    },
+    "bez_brankare": {
+     "A": [
+      [
+       3600,
+       null
+      ]
+     ],
+     "B": [
+      [
+       3489,
+       3544
+      ],
+      [
+       3600,
+       null
+      ]
+     ]
+    },
+    "datum": "26.12.2026",
+    "rozhodci": {
+     "hlavni": [
+      "Matěj Sýkora",
+      "Tomáš Hacaperka"
+     ],
+     "carovi": [
+      "Tomáš Gerát",
+      "Daniel Hynek"
+     ]
+    },
+    "divaci": "5388",
+    "tretiny": [
+     {
+      "tretina": "1",
+      "goly": [
+       1,
+       1
+      ],
+      "strely": [
+       16,
+       6
+      ]
+     },
+     {
+      "tretina": "2",
+      "goly": [
+       2,
+       0
+      ],
+      "strely": [
+       20,
+       10
+      ]
+     },
+     {
+      "tretina": "3",
+      "goly": [
+       1,
+       1
+      ],
+      "strely": [
+       10,
+       10
+      ]
+     }
+    ],
+    "najezdy": []
+   }
   },
   {
    "kolo": 31,
