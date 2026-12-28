@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T13:12:03Z",
+  "generated": "2026-12-28T16:33:25Z",
   "teams": {
     "mdo": "Mladší dorost",
     "sdo": "Starší dorost",
@@ -801,7 +801,7 @@
     {
       "team": "u20",
       "date": "2027-01-14",
-      "time": "17:30",
+      "time": "16:00",
       "home": false,
       "opponent": "HC Oceláři Třinec",
       "location": "Třinec, MINI WERK ARENA",
