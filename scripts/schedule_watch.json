@@ -241,11 +241,11 @@
   },
   "31": {
     "datum": "pondělí 28.12.",
-    "cas": "17:30",
+    "cas": null,
     "misto": "České Budějovice, Budvar aréna",
-    "odehrano": false,
+    "odehrano": true,
     "souper": "Litvínov",
-    "vysledek": null
+    "vysledek": "5:2"
   },
   "32": {
     "datum": "středa 30.12.",

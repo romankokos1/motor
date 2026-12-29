@@ -1,5 +1,5 @@
 {
- "aktualizovano": "28.12.2026 17:34",
+ "aktualizovano": "29.12.2026 09:26",
  "zapasy": [
   {
    "kolo": 1,
@@ -20080,13 +20080,720 @@
    "datum": "pondělí 28.12.",
    "domaci": "České Budějovice",
    "hoste": "Litvínov",
-   "odehrano": false,
-   "cas": "17:30",
-   "vysledek": "",
-   "hokejcz_id": null,
-   "sestava": null,
+   "odehrano": true,
+   "cas": "",
+   "vysledek": "5:2",
+   "hokejcz_id": "2928467",
+   "sestava": {
+    "A": {
+     "nazev": "BANES Motor České Budějovice",
+     "hraci": [
+      {
+       "c": "2",
+       "jmeno": "STRMEŇ Jan",
+       "post": "GK",
+       "hral": true
+      },
+      {
+       "c": "21",
+       "jmeno": "MAŘÍK Matyáš",
+       "post": "GK",
+       "hral": false
+      },
+      {
+       "c": "7",
+       "jmeno": "ŠTENCEL Jan",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "69",
+       "jmeno": "VRÁBLÍK Roman",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "98",
+       "jmeno": "KACHYŇA Ondřej",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "72",
+       "jmeno": "MCCORMACK Graeme",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "12",
+       "jmeno": "PÝCHA Pavel",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "13",
+       "jmeno": "NEDOROST Václav",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "8",
+       "jmeno": "NORDSÄTER Lucas",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "22",
+       "jmeno": "KOLÁČEK Josef",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "92",
+       "jmeno": "BELL Parker",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "45",
+       "jmeno": "ORDOŠ Jan",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "95",
+       "jmeno": "OLESEN Nick Alexander",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "42",
+       "jmeno": "HOCH Štěpán",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "16",
+       "jmeno": "LANTOŠI Róbert",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "64",
+       "jmeno": "POUR Jakub",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "26",
+       "jmeno": "ZACHAR Marek",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "56",
+       "jmeno": "BERÁNEK Martin",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "10",
+       "jmeno": "CHLUBNA Tomáš",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "20",
+       "jmeno": "TOMAN Matěj",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "37",
+       "jmeno": "HEJDUK Marek",
+       "post": "F",
+       "hral": true
+      }
+     ],
+     "brankari": [
+      {
+       "c": "2",
+       "od": "00:00"
+      }
+     ],
+     "lavicka": [
+      {
+       "jmeno": "Róbert Petrovický",
+       "funkce": "Hlavní trenér"
+      },
+      {
+       "jmeno": "David Vrbata",
+       "funkce": "Asistent trenéra"
+      },
+      {
+       "jmeno": "Valdemar Jiruš",
+       "funkce": "Asistent trenéra"
+      },
+      {
+       "jmeno": "Pavel Bláha",
+       "funkce": "Vedoucí týmu"
+      },
+      {
+       "jmeno": "Pavel Vlašic",
+       "funkce": "Kustod"
+      },
+      {
+       "jmeno": "Jiří Rotbauer",
+       "funkce": "Kustod"
+      },
+      {
+       "jmeno": "Stanislav Hrubec",
+       "funkce": "Trenér brankářů"
+      },
+      {
+       "jmeno": "Filip Krejčí",
+       "funkce": "Lékař"
+      }
+     ]
+    },
+    "B": {
+     "nazev": "HC Litvínov",
+     "hraci": [
+      {
+       "c": "42",
+       "jmeno": "TOMEK Matej",
+       "post": "GK",
+       "hral": true
+      },
+      {
+       "c": "30",
+       "jmeno": "ČAJAN Pavel",
+       "post": "GK",
+       "hral": true
+      },
+      {
+       "c": "11",
+       "jmeno": "MORAVČÍK Michal",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "72",
+       "jmeno": "JAKS Janis",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "4",
+       "jmeno": "HUSINECKÝ Vojtěch",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "27",
+       "jmeno": "CZUCZMAN Kevin Paul",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "21",
+       "jmeno": "BALÁŽ Ondřej",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "3",
+       "jmeno": "POLÁŠEK Adam",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "18",
+       "jmeno": "TITTL Filip",
+       "post": "D",
+       "hral": false
+      },
+      {
+       "c": "20",
+       "jmeno": "URBAN Tomáš",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "91",
+       "jmeno": "SUKEĽ Matúš",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "10",
+       "jmeno": "KOBLASA Petr",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "34",
+       "jmeno": "PIŠTĚK Theodor",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "25",
+       "jmeno": "KAŠE David",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "87",
+       "jmeno": "JÍCHA Josef",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "23",
+       "jmeno": "TREFNÝ Jan",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "64",
+       "jmeno": "JURČÍK Ondřej",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "12",
+       "jmeno": "ZYGMUNT Pawel",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "36",
+       "jmeno": "BERAN Vít",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "46",
+       "jmeno": "NAJMAN Ondřej",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "28",
+       "jmeno": "ŠPRYNAR Jan",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "86",
+       "jmeno": "MÍČEK Tadeáš",
+       "post": "F",
+       "hral": false
+      }
+     ],
+     "brankari": [
+      {
+       "c": "42",
+       "od": "00:00"
+      },
+      {
+       "c": "30",
+       "od": "20:00"
+      }
+     ],
+     "lavicka": [
+      {
+       "jmeno": "Robert Reichel",
+       "funkce": "Hlavní trenér"
+      },
+      {
+       "jmeno": "Ivan Švarný",
+       "funkce": "Asistent trenéra"
+      },
+      {
+       "jmeno": "Jakub Petružálek",
+       "funkce": "Asistent trenéra"
+      },
+      {
+       "jmeno": "Radko Goga",
+       "funkce": "Vedoucí týmu"
+      },
+      {
+       "jmeno": "Roman Lauko",
+       "funkce": "Kustod"
+      },
+      {
+       "jmeno": "Vladimír Brož",
+       "funkce": "Kustod"
+      },
+      {
+       "jmeno": "Zdeněk Orct",
+       "funkce": "Trenér brankářů"
+      },
+      {
+       "jmeno": "Pavel Wildumetz",
+       "funkce": "Funkcionář"
+      }
+     ]
+    }
+   },
    "sestava_cas": null,
-   "zapis": null
+   "zapis": {
+    "goly": [
+     {
+      "cas": "02:06",
+      "vteriny": 126,
+      "tym": "BANES Motor České Budějovice",
+      "strelec": "Mccormack Graeme",
+      "asistence": [
+       "Ordoš Jan",
+       "Koláček Josef"
+      ],
+      "situace": "5/5",
+      "na_ledu_za": [
+       "Mccormack Graeme",
+       "Ordoš Jan",
+       "Koláček Josef",
+       "Nordsäter Lucas",
+       "Bell Parker"
+      ],
+      "na_ledu_proti": [
+       "Jaks Janis",
+       "Moravčík Michal",
+       "Sukeľ Matúš",
+       "Urban Tomáš",
+       "Koblasa Petr"
+      ]
+     },
+     {
+      "cas": "05:00",
+      "vteriny": 300,
+      "tym": "BANES Motor České Budějovice",
+      "strelec": "Koláček Josef",
+      "asistence": [
+       "Lantoši Róbert",
+       "Hoch Štěpán"
+      ],
+      "situace": "5/5",
+      "na_ledu_za": [
+       "Koláček Josef",
+       "Lantoši Róbert",
+       "Hoch Štěpán",
+       "Nordsäter Lucas",
+       "Kachyňa Ondřej"
+      ],
+      "na_ledu_proti": [
+       "Šprynar Jan",
+       "Beran Vít",
+       "Jaks Janis",
+       "Moravčík Michal",
+       "Najman Ondřej"
+      ]
+     },
+     {
+      "cas": "16:54",
+      "vteriny": 1014,
+      "tym": "BANES Motor České Budějovice",
+      "strelec": "Olesen Nick Alexander",
+      "asistence": [
+       "Lantoši Róbert",
+       "Pýcha Pavel"
+      ],
+      "situace": "5/5",
+      "na_ledu_za": [
+       "Olesen Nick Alexander",
+       "Lantoši Róbert",
+       "Pýcha Pavel",
+       "Nedorost Václav",
+       "Hoch Štěpán"
+      ],
+      "na_ledu_proti": [
+       "Jaks Janis",
+       "Trefný Jan",
+       "Jurčík Ondřej",
+       "Husinecký Vojtěch",
+       "Zygmunt Pawel"
+      ]
+     },
+     {
+      "cas": "24:55",
+      "vteriny": 1495,
+      "tym": "HC Litvínov",
+      "strelec": "Sukeľ Matúš",
+      "asistence": [
+       "Zygmunt Pawel"
+      ],
+      "situace": "5/5",
+      "na_ledu_za": [
+       "Zygmunt Pawel",
+       "Šprynar Jan",
+       "Sukeľ Matúš",
+       "Polášek Adam",
+       "Baláž Ondřej"
+      ],
+      "na_ledu_proti": [
+       "Pour Jakub",
+       "Štencel Jan",
+       "Vráblík Roman",
+       "Bell Parker",
+       "Koláček Josef"
+      ]
+     },
+     {
+      "cas": "37:04",
+      "vteriny": 2224,
+      "tym": "HC Litvínov",
+      "strelec": "Pištěk Theodor",
+      "asistence": [
+       "Kaše David",
+       "Sukeľ Matúš"
+      ],
+      "situace": "5/4",
+      "na_ledu_za": [
+       "Koblasa Petr",
+       "Sukeľ Matúš",
+       "Pištěk Theodor",
+       "Kaše David",
+       "Jaks Janis"
+      ],
+      "na_ledu_proti": [
+       "Hejduk Marek",
+       "Kachyňa Ondřej",
+       "Hoch Štěpán",
+       "Nordsäter Lucas"
+      ]
+     },
+     {
+      "cas": "46:02",
+      "vteriny": 2762,
+      "tym": "BANES Motor České Budějovice",
+      "strelec": "Olesen Nick Alexander",
+      "asistence": [
+       "Lantoši Róbert"
+      ],
+      "situace": "5/5",
+      "na_ledu_za": [
+       "Olesen Nick Alexander",
+       "Lantoši Róbert",
+       "Mccormack Graeme",
+       "Hoch Štěpán",
+       "Kachyňa Ondřej"
+      ],
+      "na_ledu_proti": [
+       "Jurčík Ondřej",
+       "Moravčík Michal",
+       "Najman Ondřej",
+       "Urban Tomáš",
+       "Husinecký Vojtěch"
+      ]
+     },
+     {
+      "cas": "58:36",
+      "vteriny": 3516,
+      "tym": "BANES Motor České Budějovice",
+      "strelec": "Zachar Marek",
+      "asistence": [
+       "Toman Matěj",
+       "Beránek Martin"
+      ],
+      "situace": "5/5",
+      "na_ledu_za": [
+       "Zachar Marek",
+       "Toman Matěj",
+       "Beránek Martin",
+       "Štencel Jan",
+       "Vráblík Roman"
+      ],
+      "na_ledu_proti": [
+       "Sukeľ Matúš",
+       "Koblasa Petr",
+       "Pištěk Theodor",
+       "Kaše David",
+       "Zygmunt Pawel",
+       "Jaks Janis"
+      ]
+     }
+    ],
+    "tresty": [
+     {
+      "cas": "22:11",
+      "vteriny": 1331,
+      "tym": "BANES Motor České Budějovice",
+      "hrac": "Beránek Martin",
+      "min": "2",
+      "od": "22:11",
+      "do": "24:11",
+      "duvod": "hrubost"
+     },
+     {
+      "cas": "22:43",
+      "vteriny": 1363,
+      "tym": "HC Litvínov",
+      "hrac": "Sukeľ Matúš",
+      "min": "2",
+      "od": "22:43",
+      "do": "24:43",
+      "duvod": "podrážení"
+     },
+     {
+      "cas": "25:16",
+      "vteriny": 1516,
+      "tym": "HC Litvínov",
+      "hrac": "Jurčík Ondřej",
+      "min": "2",
+      "od": "25:16",
+      "do": "27:16",
+      "duvod": "sekání"
+     },
+     {
+      "cas": "30:44",
+      "vteriny": 1844,
+      "tym": "HC Litvínov",
+      "hrac": "Jurčík Ondřej",
+      "min": "2",
+      "od": "30:44",
+      "do": "32:44",
+      "duvod": "hákování"
+     },
+     {
+      "cas": "35:57",
+      "vteriny": 2157,
+      "tym": "BANES Motor České Budějovice",
+      "hrac": "Mccormack Graeme",
+      "min": "2",
+      "od": "35:57",
+      "do": "37:04",
+      "duvod": "hákování"
+     },
+     {
+      "cas": "39:33",
+      "vteriny": 2373,
+      "tym": "BANES Motor České Budějovice",
+      "hrac": "Beránek Martin",
+      "min": "2",
+      "od": "39:33",
+      "do": "41:33",
+      "duvod": "zdržování hry – vystřelení nebo vyhození puku mimo hřiště"
+     },
+     {
+      "cas": "39:58",
+      "vteriny": 2398,
+      "tym": "HC Litvínov",
+      "hrac": "Koblasa Petr",
+      "min": "2",
+      "od": "39:58",
+      "do": "41:58",
+      "duvod": "nesportovní chování"
+     },
+     {
+      "cas": "41:58",
+      "vteriny": 2518,
+      "tym": "HC Litvínov",
+      "hrac": "Koblasa Petr",
+      "min": "10",
+      "od": "41:58",
+      "do": "51:58",
+      "duvod": "napadání rozhodčích"
+     },
+     {
+      "cas": "48:23",
+      "vteriny": 2903,
+      "tym": "HC Litvínov",
+      "hrac": "Najman Ondřej",
+      "min": "2",
+      "od": "48:23",
+      "do": "50:23",
+      "duvod": "držení"
+     },
+     {
+      "cas": "54:09",
+      "vteriny": 3249,
+      "tym": "BANES Motor České Budějovice",
+      "hrac": "Hoch Štěpán",
+      "min": "2",
+      "od": "54:09",
+      "do": "56:09",
+      "duvod": "držení"
+     }
+    ],
+    "nejlepsi": {
+     "A": {
+      "tym": "BANES Motor České Budějovice",
+      "hrac": "Olesen Nick Alexander"
+     },
+     "B": {
+      "tym": "HC Litvínov",
+      "hrac": "Sukeľ Matúš"
+     }
+    },
+    "bez_brankare": {
+     "A": [
+      [
+       3600,
+       null
+      ]
+     ],
+     "B": [
+      [
+       3479,
+       3516
+      ],
+      [
+       3600,
+       null
+      ]
+     ]
+    },
+    "datum": "28.12.2026",
+    "rozhodci": {
+     "hlavni": [
+      "Matěj Sýkora",
+      "Tomáš Hacaperka"
+     ],
+     "carovi": [
+      "Michal Zíka",
+      "Jakub Frodl"
+     ]
+    },
+    "divaci": "6421",
+    "tretiny": [
+     {
+      "tretina": "1",
+      "goly": [
+       3,
+       0
+      ],
+      "strely": [
+       10,
+       7
+      ]
+     },
+     {
+      "tretina": "2",
+      "goly": [
+       0,
+       2
+      ],
+      "strely": [
+       13,
+       18
+      ]
+     },
+     {
+      "tretina": "3",
+      "goly": [
+       2,
+       0
+      ],
+      "strely": [
+       16,
+       9
+      ]
+     }
+    ],
+    "najezdy": []
+   }
   },
   {
    "kolo": 32,
