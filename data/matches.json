@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T14:15:46Z",
+  "generated": "2026-12-31T14:28:46Z",
   "teams": {
     "mdo": "Mladší dorost",
     "sdo": "Starší dorost",
@@ -817,15 +817,6 @@
       "round": null
     },
     {
-      "team": "sdo",
-      "date": "2027-01-16",
-      "time": "12:00",
-      "home": false,
-      "opponent": "HC Dukla Jihlava",
-      "location": "Jihlava, CZ LOKO ARÉNA",
-      "round": null
-    },
-    {
       "team": "u20",
       "date": "2027-01-16",
       "time": "12:15",
@@ -833,6 +824,15 @@
       "opponent": "HC Dynamo Pardubice",
       "location": "České Budějovice, Budvar aréna",
       "round": 37
+    },
+    {
+      "team": "sdo",
+      "date": "2027-01-16",
+      "time": "13:50",
+      "home": false,
+      "opponent": "HC Dukla Jihlava",
+      "location": "Jihlava, Malá hala",
+      "round": null
     },
     {
       "team": "sdo",
