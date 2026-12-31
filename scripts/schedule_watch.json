@@ -249,11 +249,11 @@
   },
   "32": {
     "datum": "středa 30.12.",
-    "cas": "18:00",
+    "cas": null,
     "misto": "Pardubice, enteria arena",
-    "odehrano": false,
+    "odehrano": true,
     "souper": "Pardubice",
-    "vysledek": null
+    "vysledek": "5:4"
   },
   "33": {
     "datum": "neděle 3.1.",

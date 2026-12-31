@@ -1,5 +1,5 @@
 {
- "aktualizovano": "30.12.2026 15:16",
+ "aktualizovano": "31.12.2026 11:01",
  "zapasy": [
   {
    "kolo": 1,
@@ -20800,13 +20800,679 @@
    "datum": "středa 30.12.",
    "domaci": "Pardubice",
    "hoste": "České Budějovice",
-   "odehrano": false,
-   "cas": "18:00",
-   "vysledek": "",
-   "hokejcz_id": null,
-   "sestava": null,
+   "odehrano": true,
+   "cas": "",
+   "vysledek": "5:4",
+   "hokejcz_id": "2928472",
+   "sestava": {
+    "A": {
+     "nazev": "HC DYNAMO PARDUBICE",
+     "hraci": [
+      {
+       "c": "32",
+       "jmeno": "SUBBAN Malcolm",
+       "post": "GK",
+       "hral": true
+      },
+      {
+       "c": "35",
+       "jmeno": "WILL Roman",
+       "post": "GK",
+       "hral": false
+      },
+      {
+       "c": "15",
+       "jmeno": "LUDVIG John",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "79",
+       "jmeno": "TOURIGNY Miguël",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "27",
+       "jmeno": "VOŽENÍLEK Marek",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "33",
+       "jmeno": "KOŠŤÁLEK Jan",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "25",
+       "jmeno": "ŠČOTKA Jan",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "43",
+       "jmeno": "GAZDA Daniel",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "34",
+       "jmeno": "ŠVEC Martin",
+       "post": "D",
+       "hral": false
+      },
+      {
+       "c": "19",
+       "jmeno": "ČERVENKA Roman",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "23",
+       "jmeno": "SEDLÁK Lukáš",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "93",
+       "jmeno": "STRÁNSKÝ Matěj",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "96",
+       "jmeno": "SMEJKAL Jiří",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "98",
+       "jmeno": "TOMÁŠEK David",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "89",
+       "jmeno": "MANDÁT Jan",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "92",
+       "jmeno": "NOSEK Tomáš",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "11",
+       "jmeno": "KONDELÍK Jáchym",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "94",
+       "jmeno": "LAUKO Jakub",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "44",
+       "jmeno": "POULÍČEK Patrik",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "71",
+       "jmeno": "SOBOTKA Vladimír",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "61",
+       "jmeno": "KAUT Martin",
+       "post": "F",
+       "hral": true
+      }
+     ],
+     "brankari": [
+      {
+       "c": "32",
+       "od": "00:00"
+      }
+     ],
+     "lavicka": [
+      {
+       "jmeno": "Filip Pešán",
+       "funkce": "Hlavní trenér"
+      },
+      {
+       "jmeno": "Karel Mlejnek",
+       "funkce": "Asistent trenéra"
+      },
+      {
+       "jmeno": "Václav Kočí",
+       "funkce": "Asistent trenéra"
+      },
+      {
+       "jmeno": "Michal Borovička",
+       "funkce": "Kustod"
+      },
+      {
+       "jmeno": "Petr Hoza",
+       "funkce": "Lékař"
+      },
+      {
+       "jmeno": "Aleš Bílek",
+       "funkce": "Kustod"
+      },
+      {
+       "jmeno": "Tomáš Hrubý",
+       "funkce": "Vedoucí týmu"
+      },
+      {
+       "jmeno": "Jiří Sklenář",
+       "funkce": "Trenér brankářů"
+      }
+     ]
+    },
+    "B": {
+     "nazev": "BANES Motor České Budějovice",
+     "hraci": [
+      {
+       "c": "21",
+       "jmeno": "MAŘÍK Matyáš",
+       "post": "GK",
+       "hral": true
+      },
+      {
+       "c": "2",
+       "jmeno": "STRMEŇ Jan",
+       "post": "GK",
+       "hral": false
+      },
+      {
+       "c": "7",
+       "jmeno": "ŠTENCEL Jan",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "69",
+       "jmeno": "VRÁBLÍK Roman",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "13",
+       "jmeno": "NEDOROST Václav",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "12",
+       "jmeno": "PÝCHA Pavel",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "98",
+       "jmeno": "KACHYŇA Ondřej",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "72",
+       "jmeno": "MCCORMACK Graeme",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "8",
+       "jmeno": "NORDSÄTER Lucas",
+       "post": "D",
+       "hral": true
+      },
+      {
+       "c": "22",
+       "jmeno": "KOLÁČEK Josef",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "92",
+       "jmeno": "BELL Parker",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "45",
+       "jmeno": "ORDOŠ Jan",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "95",
+       "jmeno": "OLESEN Nick Alexander",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "42",
+       "jmeno": "HOCH Štěpán",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "16",
+       "jmeno": "LANTOŠI Róbert",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "64",
+       "jmeno": "POUR Jakub",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "26",
+       "jmeno": "ZACHAR Marek",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "56",
+       "jmeno": "BERÁNEK Martin",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "10",
+       "jmeno": "CHLUBNA Tomáš",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "20",
+       "jmeno": "TOMAN Matěj",
+       "post": "F",
+       "hral": true
+      },
+      {
+       "c": "37",
+       "jmeno": "HEJDUK Marek",
+       "post": "F",
+       "hral": true
+      }
+     ],
+     "brankari": [
+      {
+       "c": "21",
+       "od": "00:00"
+      }
+     ],
+     "lavicka": [
+      {
+       "jmeno": "Róbert Petrovický",
+       "funkce": "Hlavní trenér"
+      },
+      {
+       "jmeno": "David Vrbata",
+       "funkce": "Asistent trenéra"
+      },
+      {
+       "jmeno": "Valdemar Jiruš",
+       "funkce": "Asistent trenéra"
+      },
+      {
+       "jmeno": "Pavel Bláha",
+       "funkce": "Vedoucí týmu"
+      },
+      {
+       "jmeno": "Pavel Vlašic",
+       "funkce": "Kustod"
+      },
+      {
+       "jmeno": "Jiří Rotbauer",
+       "funkce": "Kustod"
+      },
+      {
+       "jmeno": "Stanislav Hrubec",
+       "funkce": "Trenér brankářů"
+      },
+      {
+       "jmeno": "Vendula Scheichlová",
+       "funkce": "Lékař"
+      }
+     ]
+    }
+   },
    "sestava_cas": null,
-   "zapis": null
+   "zapis": {
+    "goly": [
+     {
+      "cas": "07:30",
+      "vteriny": 450,
+      "tym": "HC DYNAMO PARDUBICE",
+      "strelec": "Smejkal Jiří",
+      "asistence": [
+       "Mandát Jan",
+       "Košťálek Jan"
+      ],
+      "situace": "5/5",
+      "na_ledu_za": [
+       "Smejkal Jiří",
+       "Mandát Jan",
+       "Tomášek David",
+       "Voženílek Marek",
+       "Košťálek Jan"
+      ],
+      "na_ledu_proti": [
+       "Mccormack Graeme",
+       "Hejduk Marek",
+       "Kachyňa Ondřej",
+       "Toman Matěj",
+       "Beránek Martin"
+      ]
+     },
+     {
+      "cas": "10:45",
+      "vteriny": 645,
+      "tym": "HC DYNAMO PARDUBICE",
+      "strelec": "Tourigny Miguël",
+      "asistence": [
+       "Košťálek Jan"
+      ],
+      "situace": "5/5",
+      "na_ledu_za": [
+       "Tourigny Miguël",
+       "Košťálek Jan",
+       "Poulíček Patrik",
+       "Kaut Martin",
+       "Sobotka Vladimír"
+      ],
+      "na_ledu_proti": [
+       "Bell Parker",
+       "Kachyňa Ondřej",
+       "Koláček Josef",
+       "Nordsäter Lucas",
+       "Ordoš Jan"
+      ]
+     },
+     {
+      "cas": "14:56",
+      "vteriny": 896,
+      "tym": "BANES Motor České Budějovice",
+      "strelec": "Lantoši Róbert",
+      "asistence": [
+       "Štencel Jan"
+      ],
+      "situace": "5/5",
+      "na_ledu_za": [
+       "Olesen Nick Alexander",
+       "Lantoši Róbert",
+       "Pýcha Pavel",
+       "Štencel Jan",
+       "Hoch Štěpán"
+      ],
+      "na_ledu_proti": [
+       "Sobotka Vladimír",
+       "Kaut Martin",
+       "Tourigny Miguël",
+       "Ludvig John",
+       "Poulíček Patrik"
+      ]
+     },
+     {
+      "cas": "26:25",
+      "vteriny": 1585,
+      "tym": "BANES Motor České Budějovice",
+      "strelec": "Koláček Josef",
+      "asistence": [],
+      "situace": "5/5",
+      "na_ledu_za": [
+       "Bell Parker",
+       "Ordoš Jan",
+       "Pýcha Pavel",
+       "Koláček Josef",
+       "Nedorost Václav"
+      ],
+      "na_ledu_proti": [
+       "Gazda Daniel",
+       "Ščotka Jan",
+       "Kaut Martin",
+       "Poulíček Patrik",
+       "Sobotka Vladimír"
+      ]
+     },
+     {
+      "cas": "29:42",
+      "vteriny": 1782,
+      "tym": "HC DYNAMO PARDUBICE",
+      "strelec": "Tomášek David",
+      "asistence": [
+       "Červenka Roman",
+       "Smejkal Jiří"
+      ],
+      "situace": "5/4",
+      "na_ledu_za": [
+       "Tomášek David",
+       "Červenka Roman",
+       "Smejkal Jiří",
+       "Košťálek Jan",
+       "Stránský Matěj"
+      ],
+      "na_ledu_proti": [
+       "Štencel Jan",
+       "Beránek Martin",
+       "Kachyňa Ondřej",
+       "Toman Matěj"
+      ]
+     },
+     {
+      "cas": "34:08",
+      "vteriny": 2048,
+      "tym": "HC DYNAMO PARDUBICE",
+      "strelec": "Sobotka Vladimír",
+      "asistence": [
+       "Poulíček Patrik"
+      ],
+      "situace": "5/5",
+      "na_ledu_za": [
+       "Sobotka Vladimír",
+       "Poulíček Patrik",
+       "Kaut Martin",
+       "Ludvig John",
+       "Voženílek Marek"
+      ],
+      "na_ledu_proti": [
+       "Vráblík Roman",
+       "Štencel Jan",
+       "Olesen Nick Alexander",
+       "Hoch Štěpán",
+       "Lantoši Róbert"
+      ]
+     },
+     {
+      "cas": "35:38",
+      "vteriny": 2138,
+      "tym": "HC DYNAMO PARDUBICE",
+      "strelec": "Ludvig John",
+      "asistence": [
+       "Červenka Roman",
+       "Sedlák Lukáš"
+      ],
+      "situace": "5/5",
+      "na_ledu_za": [
+       "Ludvig John",
+       "Červenka Roman",
+       "Sedlák Lukáš",
+       "Tourigny Miguël",
+       "Stránský Matěj"
+      ],
+      "na_ledu_proti": [
+       "Mccormack Graeme",
+       "Olesen Nick Alexander",
+       "Nordsäter Lucas",
+       "Lantoši Róbert",
+       "Hoch Štěpán"
+      ]
+     },
+     {
+      "cas": "51:50",
+      "vteriny": 3110,
+      "tym": "BANES Motor České Budějovice",
+      "strelec": "Mccormack Graeme",
+      "asistence": [],
+      "situace": "5/4",
+      "na_ledu_za": [
+       "Mccormack Graeme",
+       "Pour Jakub",
+       "Koláček Josef",
+       "Ordoš Jan",
+       "Nedorost Václav"
+      ],
+      "na_ledu_proti": [
+       "Poulíček Patrik",
+       "Gazda Daniel",
+       "Ludvig John",
+       "Kaut Martin"
+      ]
+     },
+     {
+      "cas": "56:02",
+      "vteriny": 3362,
+      "tym": "BANES Motor České Budějovice",
+      "strelec": "Olesen Nick Alexander",
+      "asistence": [
+       "Ordoš Jan",
+       "Vráblík Roman"
+      ],
+      "situace": "5/5",
+      "na_ledu_za": [
+       "Olesen Nick Alexander",
+       "Ordoš Jan",
+       "Vráblík Roman"
+      ],
+      "na_ledu_proti": []
+     }
+    ],
+    "tresty": [
+     {
+      "cas": "29:31",
+      "vteriny": 1771,
+      "tym": "BANES Motor České Budějovice",
+      "hrac": "Vráblík Roman",
+      "min": "2",
+      "od": "29:31",
+      "do": "29:42",
+      "duvod": "podrážení"
+     },
+     {
+      "cas": "44:30",
+      "vteriny": 2670,
+      "tym": "BANES Motor České Budějovice",
+      "hrac": "Kachyňa Ondřej",
+      "min": "2",
+      "od": "44:30",
+      "do": "46:30",
+      "duvod": "sekání"
+     },
+     {
+      "cas": "50:35",
+      "vteriny": 3035,
+      "tym": "HC DYNAMO PARDUBICE",
+      "hrac": "Sedlák Lukáš",
+      "min": "2",
+      "od": "50:35",
+      "do": "51:50",
+      "duvod": "nedovolené bránění"
+     },
+     {
+      "cas": "53:13",
+      "vteriny": 3193,
+      "tym": "HC DYNAMO PARDUBICE",
+      "hrac": "Tourigny Miguël",
+      "min": "2",
+      "od": "53:13",
+      "do": "55:13",
+      "duvod": "podrážení"
+     }
+    ],
+    "nejlepsi": {
+     "A": {
+      "tym": "HC DYNAMO PARDUBICE",
+      "hrac": "Smejkal Jiří"
+     },
+     "B": {
+      "tym": "BANES Motor České Budějovice",
+      "hrac": "Koláček Josef"
+     }
+    },
+    "bez_brankare": {
+     "A": [
+      [
+       3600,
+       null
+      ]
+     ],
+     "B": [
+      [
+       3530,
+       null
+      ]
+     ]
+    },
+    "datum": "30.12.2026",
+    "rozhodci": {
+     "hlavni": [
+      "Jiří Ondráček (TR97)",
+      "Filip Vrba"
+     ],
+     "carovi": [
+      "Michal Axman",
+      "Jaroslav Peluha"
+     ]
+    },
+    "divaci": "10112",
+    "tretiny": [
+     {
+      "tretina": "1",
+      "goly": [
+       2,
+       1
+      ],
+      "strely": [
+       11,
+       14
+      ]
+     },
+     {
+      "tretina": "2",
+      "goly": [
+       3,
+       1
+      ],
+      "strely": [
+       11,
+       8
+      ]
+     },
+     {
+      "tretina": "3",
+      "goly": [
+       0,
+       2
+      ],
+      "strely": [
+       4,
+       10
+      ]
+     }
+    ],
+    "najezdy": []
+   }
   },
   {
    "kolo": 33,
