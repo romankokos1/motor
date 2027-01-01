@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T14:28:46Z",
+  "generated": "2027-01-01T14:55:13Z",
   "teams": {
     "mdo": "Mladší dorost",
     "sdo": "Starší dorost",
@@ -720,7 +720,7 @@
     {
       "team": "mdo",
       "date": "2027-01-03",
-      "time": "12:00",
+      "time": "11:30",
       "home": true,
       "opponent": "Piráti Chomutov",
       "location": "České Budějovice, Budvar aréna",
